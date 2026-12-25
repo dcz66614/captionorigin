@@ -1,0 +1,368 @@
+{
+ "n": 40,
+ "agree": 40,
+ "seed": 9404,
+ "annotator": "single (Muse), case-by-case reading of feed/episode/candidate/ACAO evidence",
+ "cases": [
+  {
+   "audit_class": "strict",
+   "name": "Think Fast Talk Smart: Communication Techniques",
+   "feed_url": "https://feeds.transistor.fm/think-fast-talk-smart-communication-techniques",
+   "episode": "352. Rethinks: A Record-Setting Coach\u2019s Guide to Communication",
+   "pub_date": "Thu, 24 Dec 2026 06:00:00 -0800",
+   "note": "Think Fast Talk Smart ep.352 (2026-12-24): single share.transistor.fm VTT, no alternative format, ACAO absent for both origins; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Closing Market Report",
+   "feed_url": "https://feeds.transistor.fm/closing-market-report",
+   "episode": "Fall 2026 Fertilizer Management Considerations",
+   "pub_date": "Thu, 15 Oct 2026 07:00:00 -0500",
+   "note": "Closing Market Report fertilizer episode (2026-10-15): Transistor VTT blocked, but JSON/SRT/HTML/plain alternatives declared; strict for WebVTT only, agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Carioca Connection - Brazilian Portuguese Conversation",
+   "feed_url": "https://feeds.transistor.fm/carioca-connection-brazilian-portuguese-conversation-79ed6130-3df4-4e42-a017-6aadd7a6ff12",
+   "episode": "Passeando com o Buddy {Having a Dog in the City}",
+   "pub_date": "Thu, 24 Dec 2026 16:00:00 +0000",
+   "note": "Carioca Connection pt-br episode (2026-12-24): Portuguese feed, Transistor transcription.vtt, ACAO absent; language matching correct, strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "The Circuit",
+   "feed_url": "https://feeds.transistor.fm/the-circuit",
+   "episode": "Episode 70!!! NPUs!!!!!!!!",
+   "pub_date": "Sun, 02 Jun 2024 10:55:10 -0700",
+   "note": "The Circuit ep.70 (2024-06-02): old episode is the most recent VTT-declaring item; Transistor blocked; strict agreed, recency subgroup excludes it.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Freak Show",
+   "feed_url": "https://feeds.metaebene.me/freakshow/mp3",
+   "episode": "FS316 Dauerfeuer",
+   "pub_date": "Wed, 23 Dec 2026 04:49:01 +0000",
+   "note": "Freak Show FS316 (2026-12-23, de-DE): freakshow.fm Podlove WebVTT over plain http, JSON alternative only, ACAO absent; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Practical AI",
+   "feed_url": "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
+   "episode": "An AI Agent Walks Into a Bank\u2026",
+   "pub_date": "Thu, 17 Dec 2026 05:00:00 -0500",
+   "note": "Practical AI bank episode (2026-12-17): Transistor VTT blocked despite four alternative formats; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "This Week in Privacy",
+   "feed_url": "https://feeds.transistor.fm/this-week-in-privacy",
+   "episode": "They Hacked Their Own Customers to Fix a Breach?",
+   "pub_date": "Sat, 12 Dec 2026 13:02:36 -0600",
+   "note": "This Week in Privacy (2026-12-12): Transistor transcript.vtt with no alternatives, ACAO absent both origins; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Python Bytes",
+   "feed_url": "https://pythonbytes.fm/episodes/rss",
+   "episode": "#510 Glazing dux",
+   "pub_date": "Tue, 22 Dec 2026 22:10:11 +0000",
+   "note": "Python Bytes #510 (2026-12-22): self-hosted pythonbytes.fm VTT, no ACAO, no alternative; independent-config strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Acquired",
+   "feed_url": "https://feeds.transistor.fm/acquired",
+   "episode": "LEGO",
+   "pub_date": "Sun, 06 Dec 2026 19:09:48 -0800",
+   "note": "Acquired LEGO (2026-12-06): share.transistor.fm VTT blocked, plain-text alternative exists; matches ideation example, strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Retirement Answers",
+   "feed_url": "https://feeds.transistor.fm/retirement-answers",
+   "episode": "Working One More Year is Costing You More Than You Realize",
+   "pub_date": "Tue, 08 Sep 2026 07:47:42 -0500",
+   "note": "Retirement Answers (2026-09-08): Transistor VTT blocked, alternatives declared; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "How to Retire on Time",
+   "feed_url": "https://feeds.transistor.fm/how-to-retire-on-time",
+   "episode": "When You Love Working but Medicare Surcharges Keep Showing Up",
+   "pub_date": "Thu, 24 Dec 2026 15:00:00 -0600",
+   "note": "How to Retire on Time Medicare episode (2026-12-24): fresh Transistor VTT, ACAO absent; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Primary Technology",
+   "feed_url": "https://feeds.transistor.fm/primary-technology",
+   "episode": "iPhone 18 Pro Reviews, iOS 27 + Siri AI are OUT, AI Annihilation or Nah?",
+   "pub_date": "Thu, 17 Sep 2026 13:31:24 -0400",
+   "note": "Primary Technology iPhone episode (2026-09-17): Transistor blocked; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "Big Digital Energy",
+   "feed_url": "https://feeds.transistor.fm/big-digital-energy",
+   "episode": "Silicon Valley & Fracking, Wind is Dead? Bank's Carbon Footprint? | BDE 08.01.23",
+   "pub_date": "Mon, 31 Jul 2023 22:05:02 -0700",
+   "note": "Big Digital Energy (2023-07-31): oldest strict audit case, Transistor VTT still server-readable but CORS-blocked; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "The Bird Bath",
+   "feed_url": "https://feeds.transistor.fm/the-bird-bath",
+   "episode": "Patterson for $4.1B, TVC Merck\u2019d, VCA/Antech One Health",
+   "pub_date": "Tue, 17 Dec 2024 09:00:00 -0500",
+   "note": "The Bird Bath (2024-12-17): Transistor VTT blocked, alternatives present; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "strict",
+   "name": "L.A. Marzulli Insights",
+   "feed_url": "https://feeds.transistor.fm/la-marzulli-insights",
+   "episode": "Our Blessed Hope: The Rapture of the Church!",
+   "pub_date": "Tue, 03 Nov 2026 21:53:42 -0800",
+   "note": "L.A. Marzulli Insights (2026-11-03): Transistor VTT blocked; strict agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "La Mano Peluda",
+   "feed_url": "https://media.rss.com/la-mano-peluda/feed.xml",
+   "episode": "La Mano Peluda I Martes 22 de Diciembre de 2026",
+   "pub_date": "Wed, 23 Dec 2026 03:55:23 GMT",
+   "note": "La Mano Peluda (2026-12-23, es): transcripts.rss.com ACAO * both origins; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "The Every Podcast",
+   "feed_url": "https://rss2.flightcast.com/vh1lt5f2oeh4a5hn5jglgpzg.xml",
+   "episode": "How Sahil Lavingia Built an IRS App With Claude",
+   "pub_date": "Wed, 23 Dec 2026 14:00:00 -0000",
+   "note": "The Every Podcast Sahil episode (2026-12-23): flightcast.com VTT ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Ron Ananian The Car Doctor",
+   "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/23b3ebcc-d509-4d04-8003-ae32006cd9bb/6079d671-6a0e-4c7c-bb47-ae32006cd9c9/podcast.rss",
+   "episode": "Another VW, Another Repair, Another Sawzall Needed - Hour 1",
+   "pub_date": "Sat, 19 Dec 2026 23:08:56 +0000",
+   "note": "Ron Ananian Car Doctor (2026-12-19): api.omny.fm ACAO *, SRT/plain also declared; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "The Shit No One Tells You About Writing",
+   "feed_url": "https://feeds.redcircle.com/92e239f2-2203-408a-956f-bca63701eced",
+   "episode": "Insights from Jessica Brody on How to Write a Murder",
+   "pub_date": "Thu, 24 Dec 2026 06:00:21 +0000",
+   "note": "Shit No One Tells You About Writing (2026-12-24): S3 pod-public-transcripts bucket ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Watchdog on Wall Street with Chris Markowski",
+   "feed_url": "https://www.spreaker.com/show/3513064/episodes/feed",
+   "episode": "The Greatest Story Ever Told Isn\u2019t Over Yet",
+   "pub_date": "Thu, 24 Dec 2026 21:00:02 +0000",
+   "note": "Watchdog on Wall Street (2026-12-24): Spreaker transcription ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Science of Reading: The Podcast",
+   "feed_url": "https://rss.buzzsprout.com/612361.rss",
+   "episode": "A better way to teach our teachers, with Dr. Karen Betz",
+   "pub_date": "Wed, 23 Apr 2025 02:00:00 -0400",
+   "note": "Science of Reading (2025-04-23): Buzzsprout transcript.vtt ACAO *; resolved agreed despite older episode.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "The Modeling Insanity Podcast",
+   "feed_url": "https://rss.buzzsprout.com/2199416.rss",
+   "episode": "Episode 55: The Insanity Year End Christmas Spectacular",
+   "pub_date": "Fri, 18 Dec 2026 15:00:00 -0500",
+   "note": "Modeling Insanity Christmas episode (2026-12-18): Buzzsprout ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "The Sean Hannity Show",
+   "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4a0aa31f-d7ec-4ee3-915f-ae300188d2da/554b2774-1072-4afc-88b3-ae300188d2e8/podcast.rss",
+   "episode": "Best of Hannity: Peter Navarro on America's Manufacturing Comeback and the Fauci Controversy",
+   "pub_date": "Thu, 24 Dec 2026 23:10:00 +0000",
+   "note": "Sean Hannity best-of (2026-12-24): Omny ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Core Memory",
+   "feed_url": "https://api.substack.com/feed/podcast/320996.rss",
+   "episode": "Would You Upload Your Brain To Live Forever? - EP 102 Michael Andregg",
+   "pub_date": "Wed, 23 Dec 2026 14:09:24 GMT",
+   "note": "Core Memory brain-upload episode (2026-12-23): Substack transcript API ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "The BYC Podcast",
+   "feed_url": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/f471b2a1-18b5-478a-bb27-adef016c50fe/117551c5-f081-4f2b-be60-adef016c5128/podcast.rss",
+   "episode": "\"Where Have All The Hundreds Gone?\"",
+   "pub_date": "Wed, 04 Dec 2024 03:34:19 +0000",
+   "note": "BYC Podcast (2024-12-04): Omny ACAO * on older declared episode; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Falen, Colt & Jenny",
+   "feed_url": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/2232c7bb-5ddd-4855-8241-b36701025e80/4ca42ca7-c49a-44a8-bae3-b36701025e89/podcast.rss",
+   "episode": "6AM Hour - Colt's Gift That'll Keep Giving",
+   "pub_date": "Wed, 23 Dec 2026 16:01:12 +0000",
+   "note": "Falen Colt & Jenny 6AM hour (2026-12-23): Omny ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Lenny's Podcast: Product | Career | Growth",
+   "feed_url": "https://api.substack.com/feed/podcast/10845.rss",
+   "episode": "Why AI is creating a boom of new artists | Inside the next creator economy",
+   "pub_date": "Tue, 22 Dec 2026 13:31:57 GMT",
+   "note": "Lenny's Podcast AI artists episode (2026-12-22): Substack ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Stammplatz \u2013 Fu\u00dfball News t\u00e4glich",
+   "feed_url": "https://stammplatz.podigee.io/feed/mp3",
+   "episode": "Winter-Spezial #3: Weihnachtswunder",
+   "pub_date": "Wed, 23 Dec 2026 23:01:00 +0000",
+   "note": "Stammplatz Winter-Spezial (2026-12-23, de): Podigee CDN ACAO *, JSON alternative; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "Feeding The Mouth That Bites You: Parenting Teens Into Adulthood",
+   "feed_url": "https://feeds.redcircle.com/ee1946d1-f358-4c27-a8c9-3d24cb517ac7",
+   "episode": "Episode 282: Did Planned Emancipation Work? Let\u2019s Ask Dr. Ken\u2019s Son (Part 1)",
+   "pub_date": "Tue, 22 Dec 2026 11:00:27 +0000",
+   "note": "Feeding The Mouth That Bites You ep.282 (2026-12-22): S3 transcripts bucket ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "resolved",
+   "name": "The UGC Industry Podcast",
+   "feed_url": "https://rss.buzzsprout.com/2644189.rss",
+   "episode": "Fired 5 Days Before His Wedding. 6 Months Later, $30K Months With UGC | Noah Montgomery, Episode 16",
+   "pub_date": "Wed, 23 Dec 2026 14:00:00 -0600",
+   "note": "UGC Industry Podcast (2026-12-23): Buzzsprout ACAO *; resolved agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Get Some with Gary Owen",
+   "feed_url": "https://rss.art19.com/get-some-with-gary-owen",
+   "episode": null,
+   "pub_date": null,
+   "note": "Get Some with Gary Owen: feed parsed, no same-language VTT declared on any item; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Luetin09 - Warhammer 40K Lore",
+   "feed_url": "https://feeds.megaphone.fm/luetin09",
+   "episode": null,
+   "pub_date": null,
+   "note": "Luetin09 Warhammer lore: no VTT declaration found; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Girls Gone Bible",
+   "feed_url": "https://rss.libsyn.com/shows/556267/destinations/4804772.xml",
+   "episode": null,
+   "pub_date": null,
+   "note": "Girls Gone Bible: no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "VREF | The Truth About the Aviation Market",
+   "feed_url": "https://api.riverside.com/hosting/KlKGheoM.rss",
+   "episode": null,
+   "pub_date": null,
+   "note": "VREF aviation episode feed: no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Chasin' The Racin'",
+   "feed_url": "https://rss.libsyn.com/shows/156062/destinations/1016660.xml",
+   "episode": null,
+   "pub_date": null,
+   "note": "Chasin' The Racin': no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "El Rinc\u00f3n De Los Errores",
+   "feed_url": "https://feeds.acast.com/public/shows/6864161ed9fe1412183f8200",
+   "episode": null,
+   "pub_date": null,
+   "note": "El Rincon De Los Errores (es): no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Comfort Eating with Siobh\u00e1n McSweeney",
+   "feed_url": "https://feeds.acast.com/public/shows/c724f78c-8484-5e91-ab3f-7b530b4240dc",
+   "episode": null,
+   "pub_date": null,
+   "note": "Comfort Eating Siobh\u00e1n McSweeney: no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Aftonbladet Krim",
+   "feed_url": "https://podcast.stream.schibsted.media/ab/1285?podcast",
+   "episode": null,
+   "pub_date": null,
+   "note": "Aftonbladet Krim (sv): Swedish feed, no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "Astrology of the Week Ahead with Chani Nicholas",
+   "feed_url": "https://anchor.fm/s/8c3f52c8/podcast/rss",
+   "episode": null,
+   "pub_date": null,
+   "note": "Astrology of the Week Ahead: no VTT declaration; no_vtt agreed.",
+   "agree": true
+  },
+  {
+   "audit_class": "no_vtt",
+   "name": "VERY DELTA with Delta Work",
+   "feed_url": "https://rss.art19.com/verydelta",
+   "episode": null,
+   "pub_date": null,
+   "note": "VERY DELTA with Delta Work: no VTT declaration; no_vtt agreed.",
+   "agree": true
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,hyperref}
+\title{CaptionOrigin: declared podcast WebVTT captions that anonymous
+third-party web players cannot read}
+\author{P094 CaptionOrigin}
+\date{2026-12-25}
+\begin{document}
+\maketitle
+\begin{abstract}
+Podcast feeds can declare a WebVTT transcript per episode
+\cite{namespace,psp}. A browser-based player on a third-party origin can
+only read that file if the transcript host allows cross-origin access
+\cite{cors,webvtt}. We sampled 2,500 chart-listed podcast feeds (seed
+9403) from a frozen frame of 7,675 Apple Podcasts chart feeds. One
+episode per feed (the most recent declaring a same-language
+\texttt{text/vtt} transcript) was tested: server-side validity and
+\texttt{Access-Control-Allow-Origin} for two public HTTPS origins, plus
+real Chromium \texttt{fetch} confirmation for every strict positive and
+a resolved sample. Of 303 eligible episodes (valid, server-readable
+declared WebVTT), 21 (6.93\%, Wilson 95\% CI 4.58--10.36\%)
+had no same-language WebVTT candidate readable cross-origin. Strict
+positives span 5 hosting configurations (freakshow.fm (1), transistor.fm (17), pythonbytes.fm (1), backbeat.cachefly.net (1), talkpython.fm (1)),
+i.e. 4 operators after merging pythonbytes.fm and talkpython.fm
+(same operator);
+excluding the largest strict configuration (transistor.fm) the rate is
+1.40\% (4/286). This measures anonymous third-party
+web-player access only: it does not claim captions are absent, that
+native apps fail, or that any host violates a specification.
+\end{abstract}
+
+\section{Introduction}
+The Podcast Namespace transcript tag lets a feed point each episode at a
+typed transcript file \cite{namespace}. Adoption studies measure whether
+the tag is declared \cite{psp,declared2026,morpheus}. A web player,
+however, runs on some other origin: reading the declared WebVTT with
+\texttt{fetch} or a \texttt{<track>} element requires the transcript
+host to return a matching \texttt{Access-Control-Allow-Origin} header
+\cite{cors}. If it does not, the declared captions silently fail to
+appear in that player even though the file exists and downloads fine
+server-side. CaptionOrigin measures how often that happens, with
+multi-candidate same-language fallback, real-browser confirmation, and
+hosting-configuration decomposition. The accompanying CLI
+(\texttt{caption-origin}) audits a feed or a direct WebVTT URL and
+exits 1 iff the episode is a strict positive.
+
+\section{Method}
+\textbf{Frame and sample.} Apple Podcasts top-podcast charts frozen
+2026-12-25 (20 country overall charts and 32 US genre charts, limit 200
+each), iTunes lookup \texttt{feedUrl}, deduplicated to 7,675 feeds.
+Simple random sample of 2,500 feeds, seed 9403. A full-frame census was
+attempted first and replaced by this sample before sample results were
+seen (scan throughput through the egress proxy); the partial
+alphabetical census rows are used only where they coincide with the
+sample. Pilot: random 300 feeds, seed 9401.
+
+\textbf{Unit.} One episode per feed: the first item declaring at least
+one same-language \texttt{text/vtt} candidate (language absent, or
+primary subtag equal to the feed language). Eligible episodes have at
+least one candidate that is HTTP 200 and a valid WebVTT (header plus a
+cue timing). Strict positives are eligible episodes where every
+eligible candidate lacks a matching ACAO for both
+\texttt{https://example.com} and \texttt{https://example.org} and real
+Chromium fetch fails from both browser test origins. Any readable
+candidate resolves the episode; plain-text/SRT/JSON alternatives are
+recorded but do not resolve the WebVTT headline.
+
+\textbf{Browser confirmation.} Chromium (Playwright headless shell,
+version recorded in \texttt{summary.json}) cannot tunnel through the VM
+egress proxy, so it uses a local TLS-terminating forward proxy that
+fetches the real upstream response preserving the browser
+\texttt{Origin} header and returns status, headers and body verbatim,
+including 3xx redirects (the proxy does not follow them), so Chromium
+itself follows each hop and applies CORS at every hop; a fetch counts
+as blocked only when an upstream response reached the proxy, otherwise
+it is indeterminate. Chromium enforces CORS on that response. One
+sampled resolved episode was header/browser-disagreeing for exactly
+this reason (redirect hop without ACAO, final response ACAO
+\texttt{*}), and one strict candidate is plain HTTP, which an HTTPS
+player would additionally block as mixed content. Playwright route fulfilment
+was tested and rejected because it bypasses CORS. Browser origins are
+two local HTTP origins; server-side checks use two public HTTPS
+origins. Header/browser disagreement is indeterminate, never strict.
+Positive control (ACAO \texttt{*}) and negative control (no ACAO) were
+verified in the same setup before the census: Darknet Diaries
+(\texttt{f.prxu.org}, ACAO \texttt{*}) fetched successfully from both
+origins; Acquired (\texttt{share.transistor.fm}, no ACAO) was blocked
+from both, reproducing the ideation examples independently.
+
+\textbf{Audit.} 40 cases (15 strict, 15 resolved, 10 no\_vtt; the sample contained
+no not-eligible episodes, so that class could not be audited) were read
+case by case (single annotator); 40 agreed with the
+classifier. Per-case notes are reproduced
+in the unit-test report.
+
+\section{Results}
+Sample scan of 2,500 feeds: 303 declared a same-language
+WebVTT on some episode (12.12\%), 2128 declared none,
+58 were feed-unreadable and 11 parse errors
+(declaration Manski bounds 12.12--14.88\%). Of the declared
+episodes checked, 303 were eligible, 0 not eligible
+(invalid or server-unreadable WebVTT), and 21 were strict
+positives: headline 6.93\% (21/303, Wilson 95\% CI
+4.58--10.36\%). All 21 strict positives were confirmed by
+real Chromium fetch failure from both origins; 39 of
+40 sampled resolved episodes were confirmed readable.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.78\textwidth]{../figures/fig1_funnel.pdf}
+\caption{Funnel from frame to strict positives.}
+\end{figure}
+
+\begin{table}[htbp]\centering
+\begin{tabular}{lrrr}\toprule
+Hosting configuration & Eligible & Strict & Rate (\%)\\\midrule
+omny.fm & 85 & 0 & 0.00\\
+buzzsprout.com & 67 & 0 & 0.00\\
+spreaker.com & 51 & 0 & 0.00\\
+podigee-cdn.net & 18 & 0 & 0.00\\
+transistor.fm & 17 & 17 & 100.00\\
+pod-public-transcripts.s3.us-east-2.amazonaws.com & 15 & 0 & 0.00\\
+flightcast.com & 12 & 0 & 0.00\\
+substack.com & 10 & 0 & 0.00\\
+rss.com & 5 & 0 & 0.00\\
+podbean.com & 4 & 0 & 0.00\\
+libsyn.com & 4 & 0 & 0.00\\
+audiorella.com & 3 & 0 & 0.00\\
+\bottomrule\end{tabular}
+\caption{Eligible episodes and strict positives by hosting
+configuration (top 12 by eligible).}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.82\textwidth]{../figures/fig2_configs.pdf}
+\caption{Strict rate by hosting configuration (eligible $\geq$ 5).}
+\end{figure}
+
+\clearpage
+\textbf{Decomposition.} Strict configurations: freakshow.fm (1), transistor.fm (17), pythonbytes.fm (1), backbeat.cachefly.net (1), talkpython.fm (1).
+pythonbytes.fm and talkpython.fm are one operator, so the strict set
+spans 4 operators (freakshow.fm (1), transistor.fm (17), talkpython.fm (incl. pythonbytes.fm) (2), backbeat.cachefly.net (1)); backbeat.cachefly.net is a
+tenant subdomain of the multi-tenant cachefly.net CDN, not the CDN
+itself.
+Excluding the largest strict configuration (transistor.fm), the rate is
+1.40\% (4/286). The configuration-equal mean over
+configurations with at least 5 eligible episodes
+(9 configurations) is 11.11\%. Among episodes published
+within 90 days, 12/240 (5.00\%) were strict.
+15 strict episodes also declared a non-WebVTT transcript format,
+which does not resolve the WebVTT headline but means a text alternative
+exists for those episodes.
+
+\section{Discussion}
+The defect is a hosting-configuration property, not a per-show choice:
+shows on a configuration without ACAO inherit the block, and shows on
+configurations serving ACAO \texttt{*} are readable. That is why the
+configuration decomposition and leave-largest-out rate matter more than
+the pooled headline. The fix on the host side is one response header;
+the workaround on the player side (server-side proxying) is exactly the
+infrastructure small web players were trying to avoid. Prior adoption
+work \cite{psp,declared2026,morpheus} counts declarations; a declared
+transcript that a class of clients cannot read is a different, narrower
+failure, and it is the one measured here.
+
+\section{Limitations}
+Chart-listed frame (popularity-biased), one episode per feed, anonymous
+access only (allowlisted origins and authenticated players are out of
+scope), local browser test origins with a header-preserving forward
+proxy (disclosed in Method), feed fetch cap 4\,MB with regex-prefix
+fallback for oversized feeds, single-annotator audit, targeted novelty
+search. Episode recency uses the declared episode's publication date;
+older declared episodes remain in the headline because players surface
+back catalogues, with the 90-day subgroup reported separately.
+
+\section{Conclusion}
+6.93\% of eligible declared-WebVTT episodes in this chart-listed
+sample cannot be read by an anonymous third-party web player, spanning
+5 hosting configurations (4 operators); excluding the
+largest, 1.40\%
+remain. Declaring captions is not the same as making them readable.
+
+\begin{thebibliography}{9}
+\bibitem{namespace} Podcasting 2.0 Podcast Namespace documentation
+(transcript tag; official guidance notes browser implementations need
+open CORS headers on transcript files), read 2026-12-25.
+\url{https://podcasting2.org/docs/podcast-namespace}
+\bibitem{psp} Podcast Standards Project, ``What We've Achieved, and
+What Comes Next'', 2025-03-24, read 2026-12-25.
+\url{https://podstandards.org/2025/03/24/podcast-standards-project-what-weve-achieved-and-what-comes-next/}
+\bibitem{declared2026} ``Do Podcasts Publish Transcripts?'' 2026 data,
+feeds read 2026-12-07, read 2026-12-25.
+\url{https://letsmakeapodcast.com/learn/do-podcasts-publish-transcripts}
+\bibitem{morpheus} Media Morpheus, ``Why Podcast Transcripts May Matter
+More to AI Than the Audio'', September 2026, read 2026-12-25.
+\url{https://mediamorpheuspress.com/blog/do-podcast-transcripts-matter-more-than-the-audio}
+\bibitem{cors} W3C, Cross-Origin Resource Sharing, Recommendation
+2014-01-16, read 2026-12-25.
+\url{https://www.w3.org/TR/2014/REC-cors-20140116/}
+\bibitem{webvtt} W3C, WebVTT: The Web Video Text Tracks Format, read
+2026-12-25. \url{https://www.w3.org/2013/07/webvtt.html}
+\end{thebibliography}
+\end{document}

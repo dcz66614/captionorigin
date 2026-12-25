@@ -1,0 +1,1052 @@
+{
+ "chromium_version": "161.0.8219.4",
+ "browser_origins": [
+  "http://127.0.0.1:18001",
+  "http://127.0.0.1:18002"
+ ],
+ "results": {
+  "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://api.omny.fm/orgs/2df1102a-5761-4c99-b489-aabd0161f8fe/clips/fdcbb6a7-525b-4f1c-9730-b52901516175/transcript?format=WebVTT&amp;t=1798065844": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/3ea926be-9be7-482a-8ac3-a44f016e43d1/clips/dc572357-1a10-4890-9b84-b524003d3fe2/transcript?format=WebVTT&amp;t=1797565578": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/82ab42a3-e901-4675-94ab-b212002e0509/transcript?format=WebVTT&t=1729652303": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/c7d3b33c-f943-4afb-8665-b0b200e579f7/clips/2f611f3b-086d-4081-8275-b51c0113ebbe/transcript?format=WebVTT&t=1797437960": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6f36ac32-c310-4035-be6a-b5290007f60a/transcript?format=WebVTT&amp;t=1797986302": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a141718a-4886-4303-a8d4-b52800036171/transcript?format=WebVTT&t=1797900620": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d53ca716-81d9-4abb-b537-b528009d98ec/transcript?format=WebVTT&t=1797933010": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://api.substack.com/feed/podcast/transcript/230810493/a2cdc8ef4b8c9f1e54d7bc523eeb99d5.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://backbeat.cachefly.net/sothereiwas/episode208.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://hosting-media.riverside.com/media/imports/podcasts/df125c80-ecdd-4034-936c-6acc861531b1/episodes/4f323d7e-3fa8-4205-965d-049dfa76ee4b/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://main.podigee-cdn.net/uploads/u16958/9a892889-4091-4a6f-a04a-4118259aacad.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://main.podigee-cdn.net/uploads/u5851/582fadad-2db4-4501-b126-1583c798ca62.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://main.podigee-cdn.net/uploads/u6755/9f64a794-09ef-4b73-874c-4cb9caccfe5f.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://main.podigee-cdn.net/uploads/u76128/5170b043-105a-42e1-b383-8519c594fc17.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://rss.flightcast.com/transcripts/01M9W66DFAT4TAQZHT5M3D8QH8.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://rss.flightcast.com/transcripts/01MAF5P52PK1ZMJGYCDAT8XDKH.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/23/4/68cef09b-9bc3-4701-a52f-e20d5dc67598_865029809.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/8/5/098a6043-2386-4a7d-b372-c219c0d462b7_2075052820.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://share.transistor.fm/s/08bd24c5/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/142843a4/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/24262c39/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/2a23d785/transcript.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/3c080790/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/4ee1874c/transcript.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/50fc43b9/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/549a3e53/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/57f8ff1a/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/687949d4/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/bb60f579/transcript.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/cd797571/transcript.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/d1cdf53c/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/e2ea5b48/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/e82cb416/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/f21cb23f/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://share.transistor.fm/s/f347354e/transcription.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt": {
+   "http://127.0.0.1:18001": false,
+   "http://127.0.0.1:18002": false
+  },
+  "https://transcription.spreaker.com/starship/8ddaf0f0-6329-4b31-9efa-9cef2aec129a/8ddaf0f0-6329-4b31-9efa-9cef2aec129a.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://transcription.spreaker.com/starship/ab5d8078-3dd7-441e-86a6-c16140c22dfe/ab5d8078-3dd7-441e-86a6-c16140c22dfe.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://transcription.spreaker.com/starship/b9d62d7b-d064-48a0-8c26-24396b3cb78e/b9d62d7b-d064-48a0-8c26-24396b3cb78e.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://transcription.spreaker.com/starship/d1cdb03a-6f40-4057-b588-d4be90295883/d1cdb03a-6f40-4057-b588-d4be90295883.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://transcripts.blubrry.com/cross_examined/133447581-37526.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://transcripts.rss.com/329672/3465769/transcript": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://transcripts.rss.com/93203/3465411/transcript": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/1005889/3868844/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/1031143/17184585/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/1385539/13387086/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/1617094/18619841/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/1819285/20305211/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/1927203/20290119/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/2199416/20296377/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/2343124/20309045/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/2501003/20312926/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/2671752/20314766/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/267857/20214779/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/688918/13754986/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  },
+  "https://www.buzzsprout.com/948082/20012700/transcript.vtt": {
+   "http://127.0.0.1:18001": true,
+   "http://127.0.0.1:18002": true
+  }
+ },
+ "proxy_seen": [
+  {
+   "url": "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+   "status": 301,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/2df1102a-5761-4c99-b489-aabd0161f8fe/clips/fdcbb6a7-525b-4f1c-9730-b52901516175/transcript?format=WebVTT&amp;t=1798065844",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/3ea926be-9be7-482a-8ac3-a44f016e43d1/clips/dc572357-1a10-4890-9b84-b524003d3fe2/transcript?format=WebVTT&amp;t=1797565578",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/82ab42a3-e901-4675-94ab-b212002e0509/transcript?format=WebVTT&t=1729652303",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/c7d3b33c-f943-4afb-8665-b0b200e579f7/clips/2f611f3b-086d-4081-8275-b51c0113ebbe/transcript?format=WebVTT&t=1797437960",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6f36ac32-c310-4035-be6a-b5290007f60a/transcript?format=WebVTT&amp;t=1797986302",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a141718a-4886-4303-a8d4-b52800036171/transcript?format=WebVTT&t=1797900620",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d53ca716-81d9-4abb-b537-b528009d98ec/transcript?format=WebVTT&t=1797933010",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://api.substack.com/feed/podcast/transcript/230810493/a2cdc8ef4b8c9f1e54d7bc523eeb99d5.vtt",
+   "status": 307,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://backbeat.cachefly.net/sothereiwas/episode208.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://hosting-media.riverside.com/media/imports/podcasts/df125c80-ecdd-4034-936c-6acc861531b1/episodes/4f323d7e-3fa8-4205-965d-049dfa76ee4b/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u16958/9a892889-4091-4a6f-a04a-4118259aacad.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u5851/582fadad-2db4-4501-b126-1583c798ca62.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u6755/9f64a794-09ef-4b73-874c-4cb9caccfe5f.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u76128/5170b043-105a-42e1-b383-8519c594fc17.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt",
+   "status": 301,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://rss.flightcast.com/transcripts/01M9W66DFAT4TAQZHT5M3D8QH8.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://rss.flightcast.com/transcripts/01MAF5P52PK1ZMJGYCDAT8XDKH.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/23/4/68cef09b-9bc3-4701-a52f-e20d5dc67598_865029809.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/8/5/098a6043-2386-4a7d-b372-c219c0d462b7_2075052820.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/2a23d785/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/549a3e53/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/d1cdf53c/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/e2ea5b48/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/8ddaf0f0-6329-4b31-9efa-9cef2aec129a/8ddaf0f0-6329-4b31-9efa-9cef2aec129a.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/ab5d8078-3dd7-441e-86a6-c16140c22dfe/ab5d8078-3dd7-441e-86a6-c16140c22dfe.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/b9d62d7b-d064-48a0-8c26-24396b3cb78e/b9d62d7b-d064-48a0-8c26-24396b3cb78e.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/d1cdb03a-6f40-4057-b588-d4be90295883/d1cdb03a-6f40-4057-b588-d4be90295883.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcripts.blubrry.com/cross_examined/133447581-37526.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcripts.rss.com/329672/3465769/transcript",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://transcripts.rss.com/93203/3465411/transcript",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1005889/3868844/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1031143/17184585/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1385539/13387086/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1617094/18619841/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1819285/20305211/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1927203/20290119/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2343124/20309045/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2501003/20312926/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2671752/20314766/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/267857/20214779/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "https://www.buzzsprout.com/948082/20012700/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18001"
+  },
+  {
+   "url": "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+   "status": 301,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/2df1102a-5761-4c99-b489-aabd0161f8fe/clips/fdcbb6a7-525b-4f1c-9730-b52901516175/transcript?format=WebVTT&amp;t=1798065844",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/3ea926be-9be7-482a-8ac3-a44f016e43d1/clips/dc572357-1a10-4890-9b84-b524003d3fe2/transcript?format=WebVTT&amp;t=1797565578",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/82ab42a3-e901-4675-94ab-b212002e0509/transcript?format=WebVTT&t=1729652303",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/c7d3b33c-f943-4afb-8665-b0b200e579f7/clips/2f611f3b-086d-4081-8275-b51c0113ebbe/transcript?format=WebVTT&t=1797437960",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6f36ac32-c310-4035-be6a-b5290007f60a/transcript?format=WebVTT&amp;t=1797986302",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a141718a-4886-4303-a8d4-b52800036171/transcript?format=WebVTT&t=1797900620",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d53ca716-81d9-4abb-b537-b528009d98ec/transcript?format=WebVTT&t=1797933010",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://api.substack.com/feed/podcast/transcript/230810493/a2cdc8ef4b8c9f1e54d7bc523eeb99d5.vtt",
+   "status": 307,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://backbeat.cachefly.net/sothereiwas/episode208.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://hosting-media.riverside.com/media/imports/podcasts/df125c80-ecdd-4034-936c-6acc861531b1/episodes/4f323d7e-3fa8-4205-965d-049dfa76ee4b/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u16958/9a892889-4091-4a6f-a04a-4118259aacad.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u5851/582fadad-2db4-4501-b126-1583c798ca62.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u6755/9f64a794-09ef-4b73-874c-4cb9caccfe5f.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://main.podigee-cdn.net/uploads/u76128/5170b043-105a-42e1-b383-8519c594fc17.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt",
+   "status": 301,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://rss.flightcast.com/transcripts/01M9W66DFAT4TAQZHT5M3D8QH8.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://rss.flightcast.com/transcripts/01MAF5P52PK1ZMJGYCDAT8XDKH.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/23/4/68cef09b-9bc3-4701-a52f-e20d5dc67598_865029809.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/8/5/098a6043-2386-4a7d-b372-c219c0d462b7_2075052820.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/2a23d785/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/549a3e53/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/d1cdf53c/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/e2ea5b48/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+   "status": 200,
+   "acao": null,
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/8ddaf0f0-6329-4b31-9efa-9cef2aec129a/8ddaf0f0-6329-4b31-9efa-9cef2aec129a.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/ab5d8078-3dd7-441e-86a6-c16140c22dfe/ab5d8078-3dd7-441e-86a6-c16140c22dfe.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/b9d62d7b-d064-48a0-8c26-24396b3cb78e/b9d62d7b-d064-48a0-8c26-24396b3cb78e.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcription.spreaker.com/starship/d1cdb03a-6f40-4057-b588-d4be90295883/d1cdb03a-6f40-4057-b588-d4be90295883.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcripts.blubrry.com/cross_examined/133447581-37526.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcripts.rss.com/329672/3465769/transcript",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://transcripts.rss.com/93203/3465411/transcript",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1005889/3868844/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1031143/17184585/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1385539/13387086/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1617094/18619841/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1819285/20305211/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/1927203/20290119/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2343124/20309045/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2501003/20312926/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/2671752/20314766/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/267857/20214779/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  },
+  {
+   "url": "https://www.buzzsprout.com/948082/20012700/transcript.vtt",
+   "status": 200,
+   "acao": "*",
+   "origin": "http://127.0.0.1:18002"
+  }
+ ],
+ "strict_feed_urls": [
+  "https://feeds.metaebene.me/freakshow/mp3",
+  "https://feeds.transistor.fm/acquired",
+  "https://feeds.transistor.fm/behavior-gap-radio-exploring-human-behavior-with-a-sharpie",
+  "https://feeds.transistor.fm/big-digital-energy",
+  "https://feeds.transistor.fm/carioca-connection-brazilian-portuguese-conversation-79ed6130-3df4-4e42-a017-6aadd7a6ff12",
+  "https://feeds.transistor.fm/closing-market-report",
+  "https://feeds.transistor.fm/how-to-retire-on-time",
+  "https://feeds.transistor.fm/la-marzulli-insights",
+  "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
+  "https://feeds.transistor.fm/primary-technology",
+  "https://feeds.transistor.fm/retirement-answer-man",
+  "https://feeds.transistor.fm/retirement-answers",
+  "https://feeds.transistor.fm/rust-in-je-hoofd",
+  "https://feeds.transistor.fm/the-bird-bath",
+  "https://feeds.transistor.fm/the-circuit",
+  "https://feeds.transistor.fm/think-fast-talk-smart-communication-techniques",
+  "https://feeds.transistor.fm/this-week-in-privacy",
+  "https://feeds.transistor.fm/youll-hear-it-music-advice",
+  "https://pythonbytes.fm/episodes/rss",
+  "https://sothereiwas.us/?feed=podcast",
+  "https://talkpython.fm/episodes/rss"
+ ],
+ "resolved_sample_feed_urls": [
+  "https://rss.buzzsprout.com/2671752.rss",
+  "https://www.omnycontent.com/d/playlist/c7d3b33c-f943-4afb-8665-b0b200e579f7/9e6a971a-adbd-468c-bcad-b24800c205e6/158f0e8b-7e30-4dd4-9aaf-b24800c20604/podcast.rss",
+  "https://www.omnycontent.com/d/playlist/2df1102a-5761-4c99-b489-aabd0161f8fe/44e0936e-923c-43c7-9e2a-aade00edf4d3/4e05fb00-5a5b-4ed9-b353-aade00edf4dd/podcast.rss",
+  "https://media.rss.com/ciro-gomez-leyva-manana/feed.xml",
+  "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/265a7456-99d5-4492-8fd3-ae4901860e2a/9017e444-6326-4ee9-b4a5-ae4901860e42/podcast.rss",
+  "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/d38f2860-1b88-4fc7-9fff-b3610111b524/baa9893e-5591-423d-a539-b3610111b967/podcast.rss",
+  "https://rss2.flightcast.com/vh1lt5f2oeh4a5hn5jglgpzg.xml",
+  "https://rss.buzzsprout.com/688918.rss",
+  "https://rss.buzzsprout.com/2199416.rss",
+  "https://rss.buzzsprout.com/267857.rss",
+  "https://www.omnycontent.com/d/playlist/3ea926be-9be7-482a-8ac3-a44f016e43d1/d3342ef4-a947-4a6c-b5f6-aa870057eef3/d3448b18-db73-4069-8135-aa8700584545/podcast.rss",
+  "https://rss.buzzsprout.com/2501003.rss",
+  "https://rss.buzzsprout.com/1819285.rss",
+  "https://feeds.redcircle.com/1863e315-c662-4e16-8595-af69e05b3bbb",
+  "https://podcast382789.podigee.io/feed/mp3",
+  "https://rss.buzzsprout.com/2343124.rss",
+  "https://rss2.flightcast.com/ct57yyzqasnbbf9cw8ibzpt8.xml",
+  "https://feeds.redcircle.com/92e239f2-2203-408a-956f-bca63701eced",
+  "https://rss.buzzsprout.com/1005889.rss",
+  "https://www.omnycontent.com/d/playlist/2fb3740d-3436-44af-8cc0-a91900716aa5/8e1ecdbc-e054-4a9f-9ec2-b4f9005bd728/53404371-e907-4cb3-b1ef-b4f9005bdb2d/podcast.rss",
+  "https://rss.buzzsprout.com/948082.rss",
+  "https://www.spreaker.com/show/2497460/episodes/feed",
+  "https://hotelmatze.podigee.io/feed/mp3",
+  "https://media.rss.com/cigarette-mom/feed.xml",
+  "https://rss.buzzsprout.com/1385539.rss",
+  "https://www.spreaker.com/show/4481264/episodes/feed",
+  "https://feeds.blubrry.com/feeds/cross_examined.xml",
+  "https://rss2.flightcast.com/g4f4s2cy2ybgvfnhmfckq85s.xml",
+  "https://api.substack.com/feed/podcast/2280890/s/104910.rss",
+  "https://rss.buzzsprout.com/1617094.rss",
+  "https://api.riverside.com/hosting/xkkbDNMf.rss",
+  "https://rss.buzzsprout.com/1927203.rss",
+  "https://www.spreaker.com/show/5091268/episodes/feed",
+  "https://feeds.redcircle.com/31f97087-e73f-4564-97ef-acf211bdee2e",
+  "https://www.spreaker.com/show/6390558/episodes/feed",
+  "https://rss.buzzsprout.com/1031143.rss",
+  "https://fastandcurious.podigee.io/feed/mp3",
+  "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/51648d0f-4d59-4bb4-984c-b4d000f70455/65573aec-705e-48e9-a213-b4d000f708c0/podcast.rss",
+  "https://rss.pdrl.fm/1f200e/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c749d540-b5b7-42b1-a855-b33100f844fa/8e017e60-9c2d-418d-97bb-b33100f84504/podcast.rss",
+  "https://einschlafen-mit-biografien.podigee.io/feed/mp3"
+ ]
+}

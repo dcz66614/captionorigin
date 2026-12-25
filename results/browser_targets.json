@@ -1,0 +1,3231 @@
+[
+ {
+  "collection_id": "277518737",
+  "name": "Freak Show",
+  "feed_url": "https://feeds.metaebene.me/freakshow/mp3",
+  "genre": "Technology",
+  "feed_host": "feeds.metaebene.me",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Freak Show",
+  "feed_language": "de-DE",
+  "n_items": 207,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "FS316 Dauerfeuer",
+  "pub_date": "Wed, 23 Dec 2026 04:49:01 +0000",
+  "candidates": [
+   {
+    "url": "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "checks": [
+   {
+    "url": "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+    "host": "freakshow.fm",
+    "config": "freakshow.fm",
+    "server_status": 200,
+    "final_url": "https://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+    "content_type": "text/vtt;charset=UTF-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1050462261",
+  "name": "Acquired",
+  "feed_url": "https://feeds.transistor.fm/acquired",
+  "genre": "Technology",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Acquired",
+  "feed_language": "en",
+  "n_items": 219,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "LEGO",
+  "pub_date": "Sun, 06 Dec 2026 19:09:48 -0800",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1034934586",
+  "name": "Behavior Gap Radio",
+  "feed_url": "https://feeds.transistor.fm/behavior-gap-radio-exploring-human-behavior-with-a-sharpie",
+  "genre": "Entrepreneurship",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Behavior Gap Radio",
+  "feed_language": "en",
+  "n_items": 747,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "1031 | Your Old Car",
+  "pub_date": "Fri, 29 Mar 2024 02:00:00 -0600",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/d1cdf53c/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/d1cdf53c/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/d1cdf53c/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1540898594",
+  "name": "Big Digital Energy",
+  "feed_url": "https://feeds.transistor.fm/big-digital-energy",
+  "genre": "Business News",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Big Digital Energy",
+  "feed_language": "en",
+  "n_items": 223,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Silicon Valley & Fracking, Wind is Dead? Bank's Carbon Footprint? | BDE 08.01.23",
+  "pub_date": "Mon, 31 Jul 2023 22:05:02 -0700",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1111786097",
+  "name": "Carioca Connection - Brazilian Portuguese Conversation",
+  "feed_url": "https://feeds.transistor.fm/carioca-connection-brazilian-portuguese-conversation-79ed6130-3df4-4e42-a017-6aadd7a6ff12",
+  "genre": "Language Learning",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Carioca Connection - Brazilian Portuguese Conversation",
+  "feed_language": "pt-br",
+  "n_items": 403,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Passeando com o Buddy {Having a Dog in the City}",
+  "pub_date": "Thu, 24 Dec 2026 16:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1033017980",
+  "name": "Closing Market Report",
+  "feed_url": "https://feeds.transistor.fm/closing-market-report",
+  "genre": "Marketing",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Closing Market Report",
+  "feed_language": "en",
+  "n_items": 1306,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Fall 2026 Fertilizer Management Considerations",
+  "pub_date": "Thu, 15 Oct 2026 07:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1760046954",
+  "name": "How to Retire on Time",
+  "feed_url": "https://feeds.transistor.fm/how-to-retire-on-time",
+  "genre": "How To",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "How to Retire on Time",
+  "feed_language": "en",
+  "n_items": 573,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "When You Love Working but Medicare Surcharges Keep Showing Up",
+  "pub_date": "Thu, 24 Dec 2026 15:00:00 -0600",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1524108558",
+  "name": "L.A. Marzulli Insights",
+  "feed_url": "https://feeds.transistor.fm/la-marzulli-insights",
+  "genre": "Education",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "L.A. Marzulli Insights",
+  "feed_language": "en",
+  "n_items": 342,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Our Blessed Hope: The Rapture of the Church!",
+  "pub_date": "Tue, 03 Nov 2026 21:53:42 -0800",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1406537385",
+  "name": "Practical AI",
+  "feed_url": "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
+  "genre": "Technology",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Practical AI",
+  "feed_language": "en-us",
+  "n_items": 387,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "An AI Agent Walks Into a Bank\u2026",
+  "pub_date": "Thu, 17 Dec 2026 05:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1723943281",
+  "name": "Primary Technology",
+  "feed_url": "https://feeds.transistor.fm/primary-technology",
+  "genre": "Technology",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Primary Technology",
+  "feed_language": "en",
+  "n_items": 170,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "iPhone 18 Pro Reviews, iOS 27 + Siri AI are OUT, AI Annihilation or Nah?",
+  "pub_date": "Thu, 17 Sep 2026 13:31:24 -0400",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "834314596",
+  "name": "Retirement Answer Man",
+  "feed_url": "https://feeds.transistor.fm/retirement-answer-man",
+  "genre": "Investing",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Retirement Answer Man",
+  "feed_language": "en",
+  "n_items": 382,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Rocking a Solo Retirement: Meet Nick/Meet Laura",
+  "pub_date": "Wed, 08 Jan 2025 05:08:00 -0600",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/e2ea5b48/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/e2ea5b48/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/e2ea5b48/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1660268930",
+  "name": "Retirement Answers",
+  "feed_url": "https://feeds.transistor.fm/retirement-answers",
+  "genre": "Investing",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Retirement Answers",
+  "feed_language": "en",
+  "n_items": 172,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Working One More Year is Costing You More Than You Realize",
+  "pub_date": "Tue, 08 Sep 2026 07:47:42 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1822546666",
+  "name": "Rust in je hoofd",
+  "feed_url": "https://feeds.transistor.fm/rust-in-je-hoofd",
+  "genre": "Mental Health",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Rust in je hoofd",
+  "feed_language": "nl",
+  "n_items": 29,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Focus vasthouden in een wereld vol afleiding \u2013 met Mark Tigchelaar",
+  "pub_date": "Tue, 15 Jul 2025 07:00:00 +0200",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/549a3e53/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/549a3e53/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/549a3e53/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1697270947",
+  "name": "The Bird Bath",
+  "feed_url": "https://feeds.transistor.fm/the-bird-bath",
+  "genre": "Business News",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Bird Bath",
+  "feed_language": "en",
+  "n_items": 183,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Patterson for $4.1B, TVC Merck\u2019d, VCA/Antech One Health",
+  "pub_date": "Tue, 17 Dec 2024 09:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1661329711",
+  "name": "The Circuit",
+  "feed_url": "https://feeds.transistor.fm/the-circuit",
+  "genre": "Technology",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Circuit",
+  "feed_language": "en",
+  "n_items": 198,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Episode 70!!! NPUs!!!!!!!!",
+  "pub_date": "Sun, 02 Jun 2024 10:55:10 -0700",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1494989268",
+  "name": "Think Fast Talk Smart: Communication Techniques",
+  "feed_url": "https://feeds.transistor.fm/think-fast-talk-smart-communication-techniques",
+  "genre": "Careers",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Think Fast Talk Smart: Communication Techniques",
+  "feed_language": "en",
+  "n_items": 305,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "352. Rethinks: A Record-Setting Coach\u2019s Guide to Communication",
+  "pub_date": "Thu, 24 Dec 2026 06:00:00 -0800",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1726826455",
+  "name": "This Week in Privacy",
+  "feed_url": "https://feeds.transistor.fm/this-week-in-privacy",
+  "genre": "Tech News",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "This Week in Privacy",
+  "feed_language": "en",
+  "n_items": 84,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "They Hacked Their Own Customers to Fix a Breach?",
+  "pub_date": "Sat, 12 Dec 2026 13:02:36 -0600",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1342674932",
+  "name": "You'll Hear It: Full Album Deep Dives with Jazz Musicians",
+  "feed_url": "https://feeds.transistor.fm/youll-hear-it-music-advice",
+  "genre": "Music Commentary",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "You'll Hear It: Full Album Deep Dives with Jazz Musicians",
+  "feed_language": "en",
+  "n_items": 659,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "The Coziest Tracks We Know",
+  "pub_date": "Mon, 19 Oct 2026 03:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/2a23d785/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/2a23d785/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/2a23d785/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1173690032",
+  "name": "Python Bytes",
+  "feed_url": "https://pythonbytes.fm/episodes/rss",
+  "genre": "Technology",
+  "feed_host": "pythonbytes.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Python Bytes",
+  "feed_language": "en-us",
+  "n_items": 510,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "#510 Glazing dux",
+  "pub_date": "Tue, 22 Dec 2026 22:10:11 +0000",
+  "candidates": [
+   {
+    "url": "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt",
+    "host": "pythonbytes.fm",
+    "config": "pythonbytes.fm",
+    "server_status": 200,
+    "final_url": "https://pythonbytes.fm/episodes/show/510/glazing-dux.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1628848482",
+  "name": "So There I Was",
+  "feed_url": "https://sothereiwas.us/?feed=podcast",
+  "genre": "Aviation",
+  "feed_host": "sothereiwas.us",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "So There I Was",
+  "feed_language": "en-US",
+  "n_items": 248,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "New Life for YL-37 Episode 208",
+  "pub_date": "Thu, 23 Apr 2026 08:05:00 +0000",
+  "candidates": [
+   {
+    "url": "https://backbeat.cachefly.net/sothereiwas/episode208.vtt",
+    "language": "en-US",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://backbeat.cachefly.net/sothereiwas/episode208.vtt",
+    "host": "backbeat.cachefly.net",
+    "config": "cachefly.net",
+    "server_status": 200,
+    "final_url": "https://backbeat.cachefly.net/sothereiwas/episode208.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "979020229",
+  "name": "Talk Python To Me",
+  "feed_url": "https://talkpython.fm/episodes/rss",
+  "genre": "Technology",
+  "feed_host": "talkpython.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Talk Python To Me",
+  "feed_language": "en-us",
+  "n_items": 573,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "#574: AI Agents + Python vs. Black Hole Jets",
+  "pub_date": "Tue, 22 Dec 2026 22:15:45 +0000",
+  "candidates": [
+   {
+    "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+    "host": "talkpython.fm",
+    "config": "talkpython.fm",
+    "server_status": 200,
+    "final_url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_blocked_header",
+    "error": null,
+    "class_browser": "cors_blocked_browser"
+   }
+  ],
+  "episode_class_header": "strict_positive",
+  "episode_class_browser": "strict_positive"
+ },
+ {
+  "collection_id": "1723059173",
+  "name": "Epic Spotlight Podcast",
+  "feed_url": "https://rss.buzzsprout.com/2671752.rss",
+  "genre": "Self-Improvement",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Epic Spotlight Podcast",
+  "feed_language": "en-us",
+  "n_items": 129,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "You Built A Successful Career, But Did You Build A Successful Life?",
+  "pub_date": "Thu, 24 Dec 2026 04:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2671752/20314766/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2671752/20314766/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2671752/20314766/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1498583582",
+  "name": "Poison Ink",
+  "feed_url": "https://www.omnycontent.com/d/playlist/c7d3b33c-f943-4afb-8665-b0b200e579f7/9e6a971a-adbd-468c-bcad-b24800c205e6/158f0e8b-7e30-4dd4-9aaf-b24800c20604/podcast.rss",
+  "genre": "True Crime",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Poison Ink",
+  "feed_language": "en-ie",
+  "n_items": 101,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Poison Ink: 04 - The Final Chapter",
+  "pub_date": "Fri, 11 Dec 2026 04:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/c7d3b33c-f943-4afb-8665-b0b200e579f7/clips/2f611f3b-086d-4081-8275-b51c0113ebbe/transcript?format=WebVTT&t=1797437960",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/c7d3b33c-f943-4afb-8665-b0b200e579f7/clips/2f611f3b-086d-4081-8275-b51c0113ebbe/transcript?format=WebVTT&t=1797437960",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/c7d3b33c-f943-4afb-8665-b0b200e579f7/clips/2f611f3b-086d-4081-8275-b51c0113ebbe/transcript?format=WebVTT&t=1797437960",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1439621652",
+  "name": "Suze Orman's Women & Money (And Everyone Smart Enough To Listen)",
+  "feed_url": "https://www.omnycontent.com/d/playlist/2df1102a-5761-4c99-b489-aabd0161f8fe/44e0936e-923c-43c7-9e2a-aade00edf4d3/4e05fb00-5a5b-4ed9-b353-aade00edf4dd/podcast.rss",
+  "genre": "Investing",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Suze Orman's Women &amp; Money (And Everyone Smart Enough To Listen)",
+  "feed_language": "en-US",
+  "n_items": 714,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Classic Suze School: Gone Fishin\u2019 with Suze, KT &amp; JB",
+  "pub_date": "Thu, 24 Dec 2026 10:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/2df1102a-5761-4c99-b489-aabd0161f8fe/clips/fdcbb6a7-525b-4f1c-9730-b52901516175/transcript?format=WebVTT&amp;t=1798065844",
+    "language": "en-us",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/2df1102a-5761-4c99-b489-aabd0161f8fe/clips/fdcbb6a7-525b-4f1c-9730-b52901516175/transcript?format=WebVTT&amp;t=1798065844",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/2df1102a-5761-4c99-b489-aabd0161f8fe/clips/fdcbb6a7-525b-4f1c-9730-b52901516175/transcript?format=WebVTT&amp;t=1798065844",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "401279623",
+  "name": "Ciro G\u00f3mez Leyva por la Ma\u00f1ana",
+  "feed_url": "https://media.rss.com/ciro-gomez-leyva-manana/feed.xml",
+  "genre": "Daily News",
+  "feed_host": "media.rss.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Ciro G\u00f3mez Leyva por la Ma\u00f1ana",
+  "feed_language": "es",
+  "n_items": 2676,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Ciro G\u00f3mez Leyva por la Ma\u00f1ana I Jueves 24 de Diciembre de 2026",
+  "pub_date": "Thu, 24 Dec 2026 17:17:39 GMT",
+  "candidates": [
+   {
+    "url": "https://transcripts.rss.com/93203/3465411/transcript",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://transcripts.rss.com/93203/3465411/transcript",
+    "host": "transcripts.rss.com",
+    "config": "rss.com",
+    "server_status": 200,
+    "final_url": "https://transcripts.rss.com/93203/3465411/transcript",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1479924698",
+  "name": "A Moment In Crime",
+  "feed_url": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/265a7456-99d5-4492-8fd3-ae4901860e2a/9017e444-6326-4ee9-b4a5-ae4901860e42/podcast.rss",
+  "genre": "True Crime",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "A Moment In Crime",
+  "feed_language": "en-US",
+  "n_items": 83,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Death in the street: The murder of Connor Morris",
+  "pub_date": "Wed, 23 Oct 2024 03:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/82ab42a3-e901-4675-94ab-b212002e0509/transcript?format=WebVTT&t=1729652303",
+    "language": "en-us",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/82ab42a3-e901-4675-94ab-b212002e0509/transcript?format=WebVTT&t=1729652303",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/82ab42a3-e901-4675-94ab-b212002e0509/transcript?format=WebVTT&t=1729652303",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1844372921",
+  "name": "Paul\u2019s Best Podcast",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/d38f2860-1b88-4fc7-9fff-b3610111b524/baa9893e-5591-423d-a539-b3610111b967/podcast.rss",
+  "genre": "Comedy Interviews",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Paul\u2019s Best Podcast",
+  "feed_language": "en-US",
+  "n_items": 65,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Jon Rudnitsky | Best Years of Our Lives",
+  "pub_date": "Thu, 24 Dec 2026 01:53:05 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a141718a-4886-4303-a8d4-b52800036171/transcript?format=WebVTT&t=1797900620",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a141718a-4886-4303-a8d4-b52800036171/transcript?format=WebVTT&t=1797900620",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a141718a-4886-4303-a8d4-b52800036171/transcript?format=WebVTT&t=1797900620",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1719789201",
+  "name": "The Every Podcast",
+  "feed_url": "https://rss2.flightcast.com/vh1lt5f2oeh4a5hn5jglgpzg.xml",
+  "genre": "Technology",
+  "feed_host": "rss2.flightcast.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Every Podcast",
+  "feed_language": "en",
+  "n_items": 142,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "How Sahil Lavingia Built an IRS App With Claude",
+  "pub_date": "Wed, 23 Dec 2026 14:00:00 -0000",
+  "candidates": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+    "language": "en",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+    "host": "rss.flightcast.com",
+    "config": "flightcast.com",
+    "server_status": 200,
+    "final_url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1490732024",
+  "name": "\u5927\u9e4f\u8bf4\u4e2d\u6587 - Speak Chinese with Da Peng",
+  "feed_url": "https://rss.buzzsprout.com/688918.rss",
+  "genre": "Language Learning",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "\u5927\u9e4f\u8bf4\u4e2d\u6587 - Speak Chinese with Da Peng",
+  "feed_language": "zh-cn",
+  "n_items": 462,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Daily Chinese Expression 222 \u300c\u6ca1\u5f97\u8bf4 VS \u6ca1\u8bf4\u7684 \u300d Speak Chinese with Da Peng \u5927\u9e4f\u8bf4\u4e2d\u6587",
+  "pub_date": "Sat, 14 Oct 2023 18:00:00 +0800",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1692283261",
+  "name": "The Modeling Insanity Podcast",
+  "feed_url": "https://rss.buzzsprout.com/2199416.rss",
+  "genre": "Hobbies",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Modeling Insanity Podcast",
+  "feed_language": "en-us",
+  "n_items": 63,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Episode 55: The Insanity Year End Christmas Spectacular",
+  "pub_date": "Fri, 18 Dec 2026 15:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1456034719",
+  "name": "Exam Study Expert: ace your exams with the science of learning",
+  "feed_url": "https://rss.buzzsprout.com/267857.rss",
+  "genre": "Courses",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Exam Study Expert: ace your exams with the science of learning",
+  "feed_language": "en-gb",
+  "n_items": 209,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "232. How To Stop Procrastinating: 4 Science-Backed Levers With Dr Piers Steel (Part 2) [Procrastination Season 4/4]",
+  "pub_date": "Sun, 13 Dec 2026 12:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/267857/20214779/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/267857/20214779/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/267857/20214779/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1473523403",
+  "name": "The Spill",
+  "feed_url": "https://www.omnycontent.com/d/playlist/3ea926be-9be7-482a-8ac3-a44f016e43d1/d3342ef4-a947-4a6c-b5f6-aa870057eef3/d3448b18-db73-4069-8135-aa8700584545/podcast.rss",
+  "genre": "Society & Culture",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "The Spill",
+  "feed_language": "en-AU",
+  "n_items": 337,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "MORNING TEA: The Year Of Anne Hathaway: Five Movies &amp; A Secret Baby",
+  "pub_date": "Thu, 24 Dec 2026 18:50:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/3ea926be-9be7-482a-8ac3-a44f016e43d1/clips/dc572357-1a10-4890-9b84-b524003d3fe2/transcript?format=WebVTT&amp;t=1797565578",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/3ea926be-9be7-482a-8ac3-a44f016e43d1/clips/dc572357-1a10-4890-9b84-b524003d3fe2/transcript?format=WebVTT&amp;t=1797565578",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/3ea926be-9be7-482a-8ac3-a44f016e43d1/clips/dc572357-1a10-4890-9b84-b524003d3fe2/transcript?format=WebVTT&amp;t=1797565578",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1664832271",
+  "name": "Hey Fundraiser!",
+  "feed_url": "https://rss.buzzsprout.com/2501003.rss",
+  "genre": "Non-Profit",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Hey Fundraiser!",
+  "feed_language": "en",
+  "n_items": 95,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "How to find major gift prospects: A conversation with Will Schrepferman",
+  "pub_date": "Wed, 23 Dec 2026 05:00:00 -0800",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2501003/20312926/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2501003/20312926/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2501003/20312926/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1631261311",
+  "name": "School for School Counselors Podcast",
+  "feed_url": "https://rss.buzzsprout.com/1819285.rss",
+  "genre": "How To",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "School for School Counselors Podcast",
+  "feed_language": "en-us",
+  "n_items": 225,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Why December Shouldn't Get the Last Word",
+  "pub_date": "Mon, 21 Dec 2026 04:00:00 -0600",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1819285/20305211/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1819285/20305211/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1819285/20305211/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1606894327",
+  "name": "Gilmore To Say: A Gilmore Girls Podcast",
+  "feed_url": "https://feeds.redcircle.com/1863e315-c662-4e16-8595-af69e05b3bbb",
+  "genre": "TV & Film",
+  "feed_host": "feeds.redcircle.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Gilmore To Say: A Gilmore Girls Podcast",
+  "feed_language": "en",
+  "n_items": 347,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "The Holiday Films That Apply to Gilmore Girls",
+  "pub_date": "Thu, 24 Dec 2026 10:00:23 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/23/4/68cef09b-9bc3-4701-a52f-e20d5dc67598_865029809.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/23/4/68cef09b-9bc3-4701-a52f-e20d5dc67598_865029809.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "pod-public-transcripts.s3.us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/23/4/68cef09b-9bc3-4701-a52f-e20d5dc67598_865029809.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1712062853",
+  "name": "Slow German listening experience",
+  "feed_url": "https://podcast382789.podigee.io/feed/mp3",
+  "genre": "Language Learning",
+  "feed_host": "podcast382789.podigee.io",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Slow German listening experience",
+  "feed_language": "de",
+  "n_items": 180,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Spenden!",
+  "pub_date": "Mon, 14 Dec 2026 05:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u76128/5170b043-105a-42e1-b383-8519c594fc17.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "checks": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u76128/5170b043-105a-42e1-b383-8519c594fc17.vtt",
+    "host": "main.podigee-cdn.net",
+    "config": "podigee-cdn.net",
+    "server_status": 200,
+    "final_url": "https://main.podigee-cdn.net/uploads/u76128/5170b043-105a-42e1-b383-8519c594fc17.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1738776739",
+  "name": "Points for Normal People by Katie's Travel Tricks",
+  "feed_url": "https://rss.buzzsprout.com/2343124.rss",
+  "genre": "How To",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Points for Normal People by Katie's Travel Tricks",
+  "feed_language": "en-us",
+  "n_items": 60,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "E59: 2026 Points Recap: The Good, the Bad and What's Coming in 2027",
+  "pub_date": "Wed, 23 Dec 2026 05:00:00 -0600",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2343124/20309045/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2343124/20309045/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2343124/20309045/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1773104705",
+  "name": "Begin Again with Davina McCall",
+  "feed_url": "https://rss2.flightcast.com/ct57yyzqasnbbf9cw8ibzpt8.xml",
+  "genre": "Self-Improvement",
+  "feed_host": "rss2.flightcast.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Begin Again with Davina McCall",
+  "feed_language": "en",
+  "n_items": 164,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Greg Wise: Stop Waiting Until It's Too Late to Talk About Grief, Death & Love!",
+  "pub_date": "Thu, 24 Dec 2026 06:00:00 -0000",
+  "candidates": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01MAF5P52PK1ZMJGYCDAT8XDKH.vtt",
+    "language": "en",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01MAF5P52PK1ZMJGYCDAT8XDKH.vtt",
+    "host": "rss.flightcast.com",
+    "config": "flightcast.com",
+    "server_status": 200,
+    "final_url": "https://rss.flightcast.com/transcripts/01MAF5P52PK1ZMJGYCDAT8XDKH.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1530250126",
+  "name": "The Shit No One Tells You About Writing",
+  "feed_url": "https://feeds.redcircle.com/92e239f2-2203-408a-956f-bca63701eced",
+  "genre": "Books",
+  "feed_host": "feeds.redcircle.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Shit No One Tells You About Writing",
+  "feed_language": "en-US",
+  "n_items": 477,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Insights from Jessica Brody on How to Write a Murder",
+  "pub_date": "Thu, 24 Dec 2026 06:00:21 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "pod-public-transcripts.s3.us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1508122332",
+  "name": "Philosophy of Psychoanalysis",
+  "feed_url": "https://rss.buzzsprout.com/1005889.rss",
+  "genre": "Courses",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Philosophy of Psychoanalysis",
+  "feed_language": "en-gb",
+  "n_items": 36,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Morality and Gender: The Superego and the Self",
+  "pub_date": "Thu, 04 Jun 2020 05:00:00 +1000",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1005889/3868844/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1005889/3868844/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1005889/3868844/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1476656511",
+  "name": "The Missing Australia",
+  "feed_url": "https://www.omnycontent.com/d/playlist/2fb3740d-3436-44af-8cc0-a91900716aa5/8e1ecdbc-e054-4a9f-9ec2-b4f9005bd728/53404371-e907-4cb3-b1ef-b4f9005bdb2d/podcast.rss",
+  "genre": "True Crime",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Missing Australia",
+  "feed_language": "en-US",
+  "n_items": 53,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Most Listened to Episodes -Paul Stevenson  missing",
+  "pub_date": "Wed, 23 Dec 2026 14:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1503931590",
+  "name": "The Wild Photographer",
+  "feed_url": "https://rss.buzzsprout.com/948082.rss",
+  "genre": "How To",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Wild Photographer",
+  "feed_language": "en-us",
+  "n_items": 96,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "How to Prepare for an African Photo Safari: Gear, Settings & Daily Checklists",
+  "pub_date": "Tue, 27 Oct 2026 04:00:00 -0400",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/948082/20012700/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/948082/20012700/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/948082/20012700/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1601657807",
+  "name": "Kiss 95-7's War of the Roses",
+  "feed_url": "https://www.spreaker.com/show/2497460/episodes/feed",
+  "genre": "Leisure",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Kiss 95-7's War of the Roses",
+  "feed_language": "en",
+  "n_items": 496,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Three's A Crowd",
+  "pub_date": "Tue, 15 Dec 2026 12:30:02 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/b9d62d7b-d064-48a0-8c26-24396b3cb78e/b9d62d7b-d064-48a0-8c26-24396b3cb78e.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/b9d62d7b-d064-48a0-8c26-24396b3cb78e/b9d62d7b-d064-48a0-8c26-24396b3cb78e.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/b9d62d7b-d064-48a0-8c26-24396b3cb78e/b9d62d7b-d064-48a0-8c26-24396b3cb78e.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1168045239",
+  "name": "Hotel Matze",
+  "feed_url": "https://hotelmatze.podigee.io/feed/mp3",
+  "genre": "Society & Culture",
+  "feed_host": "hotelmatze.podigee.io",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "Hotel Matze",
+  "feed_language": "de",
+  "n_items": 546,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Sido \u2013 Warum hast du dich zerst\u00f6rt?",
+  "pub_date": "Wed, 25 Nov 2026 16:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u16958/9a892889-4091-4a6f-a04a-4118259aacad.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "checks": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u16958/9a892889-4091-4a6f-a04a-4118259aacad.vtt",
+    "host": "main.podigee-cdn.net",
+    "config": "podigee-cdn.net",
+    "server_status": 200,
+    "final_url": "https://main.podigee-cdn.net/uploads/u16958/9a892889-4091-4a6f-a04a-4118259aacad.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1896807430",
+  "name": "Cigarette Mom Podcast with Sarah Beth Terry",
+  "feed_url": "https://media.rss.com/cigarette-mom/feed.xml",
+  "genre": "Stand-Up",
+  "feed_host": "media.rss.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Cigarette Mom Podcast with Sarah Beth Terry",
+  "feed_language": "en",
+  "n_items": 115,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "What\u2019s new in Estill County?",
+  "pub_date": "Thu, 24 Dec 2026 20:44:47 GMT",
+  "candidates": [
+   {
+    "url": "https://transcripts.rss.com/329672/3465769/transcript",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://transcripts.rss.com/329672/3465769/transcript",
+    "host": "transcripts.rss.com",
+    "config": "rss.com",
+    "server_status": 200,
+    "final_url": "https://transcripts.rss.com/329672/3465769/transcript",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1543038352",
+  "name": "The Quilter on Fire Podcast",
+  "feed_url": "https://rss.buzzsprout.com/1385539.rss",
+  "genre": "Visual Arts",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Quilter on Fire Podcast",
+  "feed_language": "en-ca",
+  "n_items": 291,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "QOF Episode 127 - QuiltCon 2024",
+  "pub_date": "Tue, 15 Aug 2023 05:00:00 -0700",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1385539/13387086/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1385539/13387086/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1385539/13387086/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1433941876",
+  "name": "The Major Wrestling Figure Podcast",
+  "feed_url": "https://www.spreaker.com/show/4481264/episodes/feed",
+  "genre": "Hobbies",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Major Wrestling Figure Podcast",
+  "feed_language": "en",
+  "n_items": 684,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Ho Ho Hoeski Bro!",
+  "pub_date": "Thu, 24 Dec 2026 05:00:02 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/ab5d8078-3dd7-441e-86a6-c16140c22dfe/ab5d8078-3dd7-441e-86a6-c16140c22dfe.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/ab5d8078-3dd7-441e-86a6-c16140c22dfe/ab5d8078-3dd7-441e-86a6-c16140c22dfe.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/ab5d8078-3dd7-441e-86a6-c16140c22dfe/ab5d8078-3dd7-441e-86a6-c16140c22dfe.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1297439270",
+  "name": "I Don't Have Enough FAITH to Be an ATHEIST",
+  "feed_url": "https://feeds.blubrry.com/feeds/cross_examined.xml",
+  "genre": "Christianity",
+  "feed_host": "feeds.blubrry.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "I Don't Have Enough FAITH to Be an ATHEIST",
+  "feed_language": "en",
+  "n_items": 300,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Why Didn't God Create a Universe Where Everyone Believed?",
+  "pub_date": "Tue, 23 Jul 2024 18:21:57 +0000",
+  "candidates": [
+   {
+    "url": "https://transcripts.blubrry.com/cross_examined/133447581-37526.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcripts.blubrry.com/cross_examined/133447581-37526.vtt",
+    "host": "transcripts.blubrry.com",
+    "config": "blubrry.com",
+    "server_status": 200,
+    "final_url": "https://transcripts.blubrry.com/cross_examined/133447581-37526.vtt",
+    "content_type": "binary/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1146329262",
+  "name": "The Howie Games",
+  "feed_url": "https://rss2.flightcast.com/g4f4s2cy2ybgvfnhmfckq85s.xml",
+  "genre": "Sports",
+  "feed_host": "rss2.flightcast.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Howie Games",
+  "feed_language": "en-au",
+  "n_items": 932,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Howie's 2026 Recommendations (Player Profile)",
+  "pub_date": "Wed, 23 Dec 2026 13:01:00 -0000",
+  "candidates": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01M9W66DFAT4TAQZHT5M3D8QH8.vtt",
+    "language": "en-au",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01M9W66DFAT4TAQZHT5M3D8QH8.vtt",
+    "host": "rss.flightcast.com",
+    "config": "flightcast.com",
+    "server_status": 200,
+    "final_url": "https://rss.flightcast.com/transcripts/01M9W66DFAT4TAQZHT5M3D8QH8.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1737037853",
+  "name": "AI Article Readings",
+  "feed_url": "https://api.substack.com/feed/podcast/2280890/s/104910.rss",
+  "genre": "Technology",
+  "feed_host": "api.substack.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "AI Article Readings",
+  "feed_language": "en",
+  "n_items": 564,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "What Child Is This - By Scott Alexander",
+  "pub_date": "Thu, 24 Dec 2026 21:22:49 GMT",
+  "candidates": [
+   {
+    "url": "https://api.substack.com/feed/podcast/transcript/230810493/a2cdc8ef4b8c9f1e54d7bc523eeb99d5.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://api.substack.com/feed/podcast/transcript/230810493/a2cdc8ef4b8c9f1e54d7bc523eeb99d5.vtt",
+    "host": "api.substack.com",
+    "config": "substack.com",
+    "server_status": 200,
+    "final_url": "https://substackcdn.com/video_upload/post/230810493/72fb44ec-7629-473c-992c-d4af4be0e2e0/1798147249/en.vtt?Expires=1798248375&Key-Pair-Id=APKAIVDA3NPSMPSPESQQ&Signature=dovwA3e8ndHVMQsonvMBIl3vBLRnKWYr-wVsUdp6PF6HAGAgoladpkY0QZxgYfhFE-LAUi-uCZUX6T3O5IktxkamFJhExhfBQkGcPjZ3G7rNtOC6JPHNzGCYxgijQW9idlWVdHUzoFzdYx4TRejIpSC~Q1D8gJU48jvckMR6XNBtAp7ijoCsZbLSMNYb0aClcg52LNEYx8IzcHjPKcRbuG1ivsoBRbr6VEDcc8GARSJpN3GnITC3j3kg-gDHWlku9U-zMog8MzHZF-4vKUnKUGnYBtGFZ6s3MIr9glsNkjaGLy6WmLBHDWMJF66lEs4Bj8SCjH2Cuzl3Sx2wwXrVHA__",
+    "content_type": "binary/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": false,
+     "http://127.0.0.1:18002": false
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "header_browser_disagree"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "indeterminate"
+ },
+ {
+  "collection_id": "1552916982",
+  "name": "Bible Book Club",
+  "feed_url": "https://rss.buzzsprout.com/1617094.rss",
+  "genre": "Christianity",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Bible Book Club",
+  "feed_language": "en-us",
+  "n_items": 306,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Esther 8: Mordecai\u2019s Rise: From Condemned to Crowned",
+  "pub_date": "Mon, 16 Feb 2026 00:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1617094/18619841/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1617094/18619841/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1617094/18619841/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1867119101",
+  "name": "The Travel Agent Guide",
+  "feed_url": "https://api.riverside.com/hosting/xkkbDNMf.rss",
+  "genre": "Marketing",
+  "feed_host": "api.riverside.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Travel Agent Guide",
+  "feed_language": "en",
+  "n_items": 49,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "5 Strategies Every Travel Advisor Needs to Implement for Success",
+  "pub_date": "Wed, 09 Dec 2026 09:00:00 GMT",
+  "candidates": [
+   {
+    "url": "https://hosting-media.riverside.com/media/imports/podcasts/df125c80-ecdd-4034-936c-6acc861531b1/episodes/4f323d7e-3fa8-4205-965d-049dfa76ee4b/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://hosting-media.riverside.com/media/imports/podcasts/df125c80-ecdd-4034-936c-6acc861531b1/episodes/4f323d7e-3fa8-4205-965d-049dfa76ee4b/transcript.vtt",
+    "host": "hosting-media.riverside.com",
+    "config": "riverside.com",
+    "server_status": 200,
+    "final_url": "https://hosting-media.riverside.com/media/imports/podcasts/df125c80-ecdd-4034-936c-6acc861531b1/episodes/4f323d7e-3fa8-4205-965d-049dfa76ee4b/transcript.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1612141663",
+  "name": "Missions to Movements",
+  "feed_url": "https://rss.buzzsprout.com/1927203.rss",
+  "genre": "Non-Profit",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Missions to Movements",
+  "feed_language": "en-us",
+  "n_items": 285,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "I Graded My 2026 Predictions + One Thing That Changes Everything for Monthly Giving in 2027",
+  "pub_date": "Wed, 23 Dec 2026 05:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1927203/20290119/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1927203/20290119/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1927203/20290119/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1585157062",
+  "name": "The Paul Jr. Podcast",
+  "feed_url": "https://www.spreaker.com/show/5091268/episodes/feed",
+  "genre": "Automotive",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Paul Jr. Podcast",
+  "feed_language": "en",
+  "n_items": 30,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Brandon Steiner on Building a Sports Memorabilia Empire | Paul Jr Podcast",
+  "pub_date": "Thu, 19 Feb 2026 12:07:17 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/d1cdb03a-6f40-4057-b588-d4be90295883/d1cdb03a-6f40-4057-b588-d4be90295883.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/d1cdb03a-6f40-4057-b588-d4be90295883/d1cdb03a-6f40-4057-b588-d4be90295883.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/d1cdb03a-6f40-4057-b588-d4be90295883/d1cdb03a-6f40-4057-b588-d4be90295883.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1572904295",
+  "name": "SOGCast: Untold Stories of MAC V SOG",
+  "feed_url": "https://feeds.redcircle.com/31f97087-e73f-4564-97ef-acf211bdee2e",
+  "genre": "History",
+  "feed_host": "feeds.redcircle.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "SOGCast: Untold Stories of MAC V SOG",
+  "feed_language": "en-US",
+  "n_items": 61,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "061: A Unique Historical Perspective of The Battle for the Ho Chi Minh Trail with David Karle",
+  "pub_date": "Tue, 08 Dec 2026 08:05:02 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/8/5/098a6043-2386-4a7d-b372-c219c0d462b7_2075052820.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/8/5/098a6043-2386-4a7d-b372-c219c0d462b7_2075052820.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "pod-public-transcripts.s3.us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/8/5/098a6043-2386-4a7d-b372-c219c0d462b7_2075052820.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1748854144",
+  "name": "The Dr. Sarah Hensley Show",
+  "feed_url": "https://www.spreaker.com/show/6390558/episodes/feed",
+  "genre": "Self-Improvement",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Dr. Sarah Hensley Show",
+  "feed_language": "en",
+  "n_items": 131,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Merry Christmas from Sarah & Raina + A Special Holiday Gift",
+  "pub_date": "Tue, 22 Dec 2026 10:30:02 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/8ddaf0f0-6329-4b31-9efa-9cef2aec129a/8ddaf0f0-6329-4b31-9efa-9cef2aec129a.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/8ddaf0f0-6329-4b31-9efa-9cef2aec129a/8ddaf0f0-6329-4b31-9efa-9cef2aec129a.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/8ddaf0f0-6329-4b31-9efa-9cef2aec129a/8ddaf0f0-6329-4b31-9efa-9cef2aec129a.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1510793933",
+  "name": "One Visit Away",
+  "feed_url": "https://rss.buzzsprout.com/1031143.rss",
+  "genre": "Non-Profit",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "One Visit Away",
+  "feed_language": "en-us",
+  "n_items": 285,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "#191 The Donor Slammed His Hands On The Table with Claire Keupen",
+  "pub_date": "Mon, 19 May 2025 05:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1031143/17184585/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1031143/17184585/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1031143/17184585/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1610760757",
+  "name": "FAST & CURIOUS",
+  "feed_url": "https://fastandcurious.podigee.io/feed/mp3",
+  "genre": "Business",
+  "feed_host": "fastandcurious.podigee.io",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "FAST & CURIOUS",
+  "feed_language": "de",
+  "n_items": 350,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "#220 Bescherung im Podcast: Unsere Weihnachtsgeschenke",
+  "pub_date": "Thu, 24 Dec 2026 02:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u5851/582fadad-2db4-4501-b126-1583c798ca62.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "checks": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u5851/582fadad-2db4-4501-b126-1583c798ca62.vtt",
+    "host": "main.podigee-cdn.net",
+    "config": "podigee-cdn.net",
+    "server_status": 200,
+    "final_url": "https://main.podigee-cdn.net/uploads/u5851/582fadad-2db4-4501-b126-1583c798ca62.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "6817266814",
+  "name": "Get Worse with Kyle Prue",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/51648d0f-4d59-4bb4-984c-b4d000f70455/65573aec-705e-48e9-a213-b4d000f708c0/podcast.rss",
+  "genre": "Comedy Interviews",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Get Worse with Kyle Prue",
+  "feed_language": "en-US",
+  "n_items": 15,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Best of Advice Compilation (Episodes 1-11)",
+  "pub_date": "Tue, 22 Dec 2026 11:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d53ca716-81d9-4abb-b537-b528009d98ec/transcript?format=WebVTT&t=1797933010",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d53ca716-81d9-4abb-b537-b528009d98ec/transcript?format=WebVTT&t=1797933010",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d53ca716-81d9-4abb-b537-b528009d98ec/transcript?format=WebVTT&t=1797933010",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1156592336",
+  "name": "The Chuck ToddCast",
+  "feed_url": "https://rss.pdrl.fm/1f200e/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c749d540-b5b7-42b1-a855-b33100f844fa/8e017e60-9c2d-418d-97bb-b33100f84504/podcast.rss",
+  "genre": "News",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": true,
+  "class": "declared_vtt",
+  "parse_fallback": "regex_prefix",
+  "feed_title": "The Chuck ToddCast",
+  "feed_language": "en",
+  "n_items": 270,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Chuck\u2019s Commentary - The \u201cLooting\u201d Stage Of Trump\u2019s Presidency + The Icons &amp; Leaders We Lost In 2026",
+  "pub_date": "Wed, 23 Dec 2026 10:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6f36ac32-c310-4035-be6a-b5290007f60a/transcript?format=WebVTT&amp;t=1797986302",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6f36ac32-c310-4035-be6a-b5290007f60a/transcript?format=WebVTT&amp;t=1797986302",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6f36ac32-c310-4035-be6a-b5290007f60a/transcript?format=WebVTT&amp;t=1797986302",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ },
+ {
+  "collection_id": "1795899553",
+  "name": "Einschlafen mit Biografien",
+  "feed_url": "https://einschlafen-mit-biografien.podigee.io/feed/mp3",
+  "genre": "Society & Culture",
+  "feed_host": "einschlafen-mit-biografien.podigee.io",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Einschlafen mit Biografien",
+  "feed_language": "de",
+  "n_items": 345,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Nikolaus von Myra (T\u00fcrchen #5)",
+  "pub_date": "Sat, 05 Dec 2026 17:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u6755/9f64a794-09ef-4b73-874c-4cb9caccfe5f.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "checks": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u6755/9f64a794-09ef-4b73-874c-4cb9caccfe5f.vtt",
+    "host": "main.podigee-cdn.net",
+    "config": "podigee-cdn.net",
+    "server_status": 200,
+    "final_url": "https://main.podigee-cdn.net/uploads/u6755/9f64a794-09ef-4b73-874c-4cb9caccfe5f.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": {
+     "http://127.0.0.1:18001": true,
+     "http://127.0.0.1:18002": true
+    },
+    "class": "cors_readable_header",
+    "error": null,
+    "class_browser": "cors_readable_browser"
+   }
+  ],
+  "episode_class_header": "resolved",
+  "episode_class_browser": "resolved"
+ }
+]

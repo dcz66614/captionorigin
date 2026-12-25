@@ -1,0 +1,1523 @@
+[
+ {
+  "collection_id": "290803395",
+  "name": "Focus on the Family with Jim Daly",
+  "feed_url": "https://www.omnycontent.com/d/playlist/6b62b447-e557-44a9-ae88-af6300da5440/89194dc4-3e99-4afa-b386-af88014d8e14/482a21be-8b10-4add-a481-af88014d8e1d/podcast.rss",
+  "genre": "Parenting",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Focus on the Family with Jim Daly",
+  "feed_language": "en",
+  "n_items": 1131,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Reflecting on Our Blessings at Thanksgiving",
+  "pub_date": "Thu, 28 Nov 2024 07:00:07 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/6b62b447-e557-44a9-ae88-af6300da5440/clips/8c7dd8ec-061a-454f-8a6d-b23600856075/transcript?format=WebVTT&t=1737678912",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/6b62b447-e557-44a9-ae88-af6300da5440/clips/8c7dd8ec-061a-454f-8a6d-b23600856075/transcript?format=WebVTT&t=1737678912",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/6b62b447-e557-44a9-ae88-af6300da5440/clips/8c7dd8ec-061a-454f-8a6d-b23600856075/transcript?format=WebVTT&t=1737678912",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1329830361",
+  "name": "Sustainable Minimalists",
+  "feed_url": "https://rss.introcast.io/1329830361/feeds.simplecast.com/mzmklFCV",
+  "genre": "Home & Garden",
+  "feed_host": "rss.introcast.io",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Sustainable Minimalists",
+  "feed_language": "en",
+  "n_items": 605,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "The Holiday Hangover Nobody Talks About (Trash)",
+  "pub_date": "Mon, 21 Dec 2026 23:01:40 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/20/17/abde50e3-b081-45ba-814a-8b2b9e53b4e0_3157338853.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/20/17/abde50e3-b081-45ba-814a-8b2b9e53b4e0_3157338853.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/20/17/abde50e3-b081-45ba-814a-8b2b9e53b4e0_3157338853.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1571545639",
+  "name": "Intentionally Blank",
+  "feed_url": "https://rss.buzzsprout.com/1796140.rss",
+  "genre": "Film Reviews",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Intentionally Blank",
+  "feed_language": "en-us",
+  "n_items": 289,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Our Timely Review of King Arthur \u2014 Intentionally Blank Ep. 290",
+  "pub_date": "Wed, 23 Dec 2026 13:00:00 -0700",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/1796140/20319467/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/1796140/20319467/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "www.buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/1796140/20319467/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1267192213",
+  "name": "Psykologen i \u00d8ret",
+  "feed_url": "https://www.spreaker.com/show/6125710/episodes/feed",
+  "genre": "Mental Health",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Psykologen i \u00d8ret",
+  "feed_language": "da",
+  "n_items": 432,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Tilbageblik p\u00e5 \u00e5ret der gik (\u00c5rsrefleksion del 1)",
+  "pub_date": "Mon, 21 Dec 2026 07:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/d04e4528-9f80-4c46-8bea-4f19868143e5/d04e4528-9f80-4c46-8bea-4f19868143e5.vtt",
+    "language": "da",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/d04e4528-9f80-4c46-8bea-4f19868143e5/d04e4528-9f80-4c46-8bea-4f19868143e5.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/d04e4528-9f80-4c46-8bea-4f19868143e5/d04e4528-9f80-4c46-8bea-4f19868143e5.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "884643408",
+  "name": "Happy English Podcast (Natural American English)",
+  "feed_url": "https://www.spreaker.com/show/5900997/episodes/feed",
+  "genre": "Language Learning",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Happy English Podcast (Natural American English)",
+  "feed_language": "en",
+  "n_items": 1000,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "1143 - Up to My Eyeballs! - Everyday English with UP",
+  "pub_date": "Wed, 23 Dec 2026 01:41:07 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/d643160b-40d9-4213-b52a-cdc673ac5d3a/d643160b-40d9-4213-b52a-cdc673ac5d3a.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/d643160b-40d9-4213-b52a-cdc673ac5d3a/d643160b-40d9-4213-b52a-cdc673ac5d3a.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/d643160b-40d9-4213-b52a-cdc673ac5d3a/d643160b-40d9-4213-b52a-cdc673ac5d3a.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1753117762",
+  "name": "Shell Game",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/d3d3abca-191a-4010-8160-b3530112d393/c639b22c-ee8c-43dd-86c1-b3530112d3a3/podcast.rss",
+  "genre": "Technology",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Shell Game",
+  "feed_language": "en",
+  "n_items": 22,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Presenting Heavyweight | La Fortitudo",
+  "pub_date": "Wed, 09 Dec 2026 11:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e623cd12-c4ee-4e0c-aeae-b51b002e3141/transcript?format=WebVTT&t=1796784906",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e623cd12-c4ee-4e0c-aeae-b51b002e3141/transcript?format=WebVTT&t=1796784906",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e623cd12-c4ee-4e0c-aeae-b51b002e3141/transcript?format=WebVTT&t=1796784906",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1490732024",
+  "name": "\u5927\u9e4f\u8bf4\u4e2d\u6587 - Speak Chinese with Da Peng",
+  "feed_url": "https://rss.buzzsprout.com/688918.rss",
+  "genre": "Language Learning",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "\u5927\u9e4f\u8bf4\u4e2d\u6587 - Speak Chinese with Da Peng",
+  "feed_language": "zh-cn",
+  "n_items": 537,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Daily Chinese Expression 222 \u300c\u6ca1\u5f97\u8bf4 VS \u6ca1\u8bf4\u7684 \u300d Speak Chinese with Da Peng \u5927\u9e4f\u8bf4\u4e2d\u6587",
+  "pub_date": "Sat, 14 Oct 2023 18:00:00 +0800",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "www.buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/688918/13754986/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1518326010",
+  "name": "Elevate Construction",
+  "feed_url": "https://rss.libsyn.com/shows/278000/destinations/2129210.xml",
+  "genre": "How To",
+  "feed_host": "rss.libsyn.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Elevate Construction",
+  "feed_language": "en",
+  "n_items": 1755,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Ep.1756 - The Root of All Evil",
+  "pub_date": "Wed, 23 Dec 2026 12:42:00 +0000",
+  "candidates": [
+   {
+    "url": "https://static.libsyn.com/p/assets/f/d/2/d/fd2d0d7c1ec2295fe55e3c100dce7605/Ep._1756.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://static.libsyn.com/p/assets/f/d/2/d/fd2d0d7c1ec2295fe55e3c100dce7605/Ep._1756.vtt",
+    "host": "static.libsyn.com",
+    "config": "libsyn.com",
+    "server_status": 200,
+    "final_url": "https://static.libsyn.com/p/assets/f/d/2/d/fd2d0d7c1ec2295fe55e3c100dce7605/Ep._1756.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1665476262",
+  "name": "monos estoc\u00e1sticos",
+  "feed_url": "https://cuonda.com/monos-estocasticos/feed",
+  "genre": "Tech News",
+  "feed_host": "cuonda.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "monos estoc\u00e1sticos",
+  "feed_language": "es",
+  "n_items": 196,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Claude y GPT-Ada controlan la super inteligencia artificial: el l\u00edmite es la feria de Albacete",
+  "pub_date": "Wed, 23 Dec 2026 06:00:00 +0100",
+  "candidates": [
+   {
+    "url": "https://cuonda.com/monos-estocasticos/claude-y-gpt-ada-controlan-la-super-inteligencia-artificial-el-limite-es-la-feria-de-albacete/subtitles.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "plain/txt",
+   "text/srt"
+  ],
+  "checks": [
+   {
+    "url": "https://cuonda.com/monos-estocasticos/claude-y-gpt-ada-controlan-la-super-inteligencia-artificial-el-limite-es-la-feria-de-albacete/subtitles.vtt",
+    "host": "cuonda.com",
+    "config": "cuonda.com",
+    "server_status": 200,
+    "final_url": "https://cuonda.com/monos-estocasticos/claude-y-gpt-ada-controlan-la-super-inteligencia-artificial-el-limite-es-la-feria-de-albacete/subtitles.vtt",
+    "content_type": "text/file; charset=UTF-8",
+    "valid_vtt": false,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "invalid_vtt",
+    "error": null
+   }
+  ],
+  "episode_class_header": "not_eligible"
+ },
+ {
+  "collection_id": "1598263842",
+  "name": "Kluck",
+  "feed_url": "https://feeds.redcircle.com/a116c349-79d4-449e-988f-1d04b1f7d8fe",
+  "genre": "Hobbies",
+  "feed_host": "feeds.redcircle.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Kluck",
+  "feed_language": "en-US",
+  "n_items": 240,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Dirtbag Consultants",
+  "pub_date": "Wed, 23 Dec 2026 10:00:47 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/19/16/8ef00e3f-3e1b-4936-b32f-d730ec194d77_1463515406.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/19/16/8ef00e3f-3e1b-4936-b32f-d730ec194d77_1463515406.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/19/16/8ef00e3f-3e1b-4936-b32f-d730ec194d77_1463515406.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1442391141",
+  "name": "Feeling Things with Amy & Kat",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/da2531e9-7a27-4c06-9356-ae320081e071/f4572821-04cd-482a-94f5-ae320081e0a9/podcast.rss",
+  "genre": "Self-Improvement",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Feeling Things with Amy & Kat",
+  "feed_language": "en-US",
+  "n_items": 1371,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "You Are Not Alone + Merry Christmas, We LOVE Y\u2019all (Couch Talks)",
+  "pub_date": "Thu, 24 Dec 2026 12:52:09 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2f2c3f45-c708-4143-8737-b52a00cb195d/transcript?format=WebVTT&t=1798116714",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2f2c3f45-c708-4143-8737-b52a00cb195d/transcript?format=WebVTT&t=1798116714",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2f2c3f45-c708-4143-8737-b52a00cb195d/transcript?format=WebVTT&t=1798116714",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1428670057",
+  "name": "The Pioneer Morning Briefing - Nachrichten aus Politik und Wirtschaft",
+  "feed_url": "https://dasmorningbriefing.podigee.io/feed/mp3",
+  "genre": "Daily News",
+  "feed_host": "dasmorningbriefing.podigee.io",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Pioneer Morning Briefing - Nachrichten aus Politik und Wirtschaft",
+  "feed_language": "de",
+  "n_items": 500,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Trailer",
+  "pub_date": "Thu, 10 Sep 2026 08:19:20 +0000",
+  "candidates": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u3309/2f574272-ab6c-4fae-8b78-6747e2216120.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "checks": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u3309/2f574272-ab6c-4fae-8b78-6747e2216120.vtt",
+    "host": "main.podigee-cdn.net",
+    "config": "podigee-cdn.net",
+    "server_status": 200,
+    "final_url": "https://main.podigee-cdn.net/uploads/u3309/2f574272-ab6c-4fae-8b78-6747e2216120.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1751194045",
+  "name": "Tony Mantor's : Almost Live..... Nashville",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c41d385f-64b2-4514-9415-b4d50130ce01/d1742151-672b-4e4d-997b-b4d50130ce0c/podcast.rss",
+  "genre": "Music Interviews",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Tony Mantor's : Almost Live..... Nashville",
+  "feed_language": "en-US",
+  "n_items": 104,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Alison Wheeler: From The Beautiful South to Finding Her Own Voice",
+  "pub_date": "Tue, 22 Dec 2026 23:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b6465b33-f4be-47be-819a-b50500293893/transcript?format=WebVTT&t=1794883015",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b6465b33-f4be-47be-819a-b50500293893/transcript?format=WebVTT&t=1794883015",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b6465b33-f4be-47be-819a-b50500293893/transcript?format=WebVTT&t=1794883015",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1412002260",
+  "name": "Power Pizza",
+  "feed_url": "https://www.spreaker.com/show/3039391/episodes/feed",
+  "genre": "Leisure",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Power Pizza",
+  "feed_language": "it",
+  "n_items": 423,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "410: Lady Sgagarsi",
+  "pub_date": "Fri, 18 Dec 2026 09:00:02 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/9aca3688-d7cc-4f10-86d1-e1da4f2eeaf0/9aca3688-d7cc-4f10-86d1-e1da4f2eeaf0.vtt",
+    "language": "it",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/9aca3688-d7cc-4f10-86d1-e1da4f2eeaf0/9aca3688-d7cc-4f10-86d1-e1da4f2eeaf0.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/9aca3688-d7cc-4f10-86d1-e1da4f2eeaf0/9aca3688-d7cc-4f10-86d1-e1da4f2eeaf0.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "979020229",
+  "name": "Talk Python To Me",
+  "feed_url": "https://talkpython.fm/episodes/rss",
+  "genre": "Technology",
+  "feed_host": "talkpython.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Talk Python To Me",
+  "feed_language": "en-us",
+  "n_items": 573,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "#574: AI Agents + Python vs. Black Hole Jets",
+  "pub_date": "Tue, 22 Dec 2026 22:15:45 +0000",
+  "candidates": [
+   {
+    "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+    "host": "talkpython.fm",
+    "config": "talkpython.fm",
+    "server_status": 200,
+    "final_url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "strict_positive"
+ },
+ {
+  "collection_id": "1712826779",
+  "name": "Trasnoche Paranormal",
+  "feed_url": "https://www.spreaker.com/show/3291050/episodes/feed",
+  "genre": "Leisure",
+  "feed_host": "www.spreaker.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Trasnoche Paranormal",
+  "feed_language": "es",
+  "n_items": 1000,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "MARTES 22-12-2026 COMPLETO TRASNOCHE PARANORMAL",
+  "pub_date": "Wed, 23 Dec 2026 02:50:01 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/26226518-d9a4-41fc-a695-ae71c1f70044/26226518-d9a4-41fc-a695-ae71c1f70044.vtt",
+    "language": "es",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/26226518-d9a4-41fc-a695-ae71c1f70044/26226518-d9a4-41fc-a695-ae71c1f70044.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/26226518-d9a4-41fc-a695-ae71c1f70044/26226518-d9a4-41fc-a695-ae71c1f70044.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1643974551",
+  "name": "Bone Valley",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2b18f6f0-09c0-471e-b663-aeed010410fa/da6eda02-def2-4de4-a1c2-aeed010456a1/podcast.rss",
+  "genre": "True Crime",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Bone Valley",
+  "feed_language": "en-US",
+  "n_items": 76,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Introducing: Bone Valley",
+  "pub_date": "Wed, 07 Sep 2022 13:18:07 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a321445d-9d31-4849-8103-af0900db1e3a/transcript?format=WebVTT&t=1765048904",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a321445d-9d31-4849-8103-af0900db1e3a/transcript?format=WebVTT&t=1765048904",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a321445d-9d31-4849-8103-af0900db1e3a/transcript?format=WebVTT&t=1765048904",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1754023689",
+  "name": "The Science of Reading Formula",
+  "feed_url": "https://rss.buzzsprout.com/2379742.rss",
+  "genre": "How To",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Science of Reading Formula",
+  "feed_language": "en-us",
+  "n_items": 131,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "\"Your Brain Just Grew\": How One Teacher Turned Mistakes Into the Best Part of Her Classroom with Wendy Turner",
+  "pub_date": "Mon, 21 Dec 2026 00:00:00 -0800",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2379742/19811098/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2379742/19811098/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "www.buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2379742/19811098/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1180733925",
+  "name": "The Bechdel Cast",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a50ac151-73f4-4192-a26a-ae320005ba2d/dc746010-090c-490a-82a3-ae320005ba3b/podcast.rss",
+  "genre": "Film Reviews",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Bechdel Cast",
+  "feed_language": "en-US",
+  "n_items": 527,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "An Extremely Tour Plugs Minisode: PNW & Texas Edition",
+  "pub_date": "Thu, 24 Dec 2026 10:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ef6326a5-7e50-4621-b4e3-b52701799d77/transcript?format=WebVTT&t=1797893844",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ef6326a5-7e50-4621-b4e3-b52701799d77/transcript?format=WebVTT&t=1797893844",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ef6326a5-7e50-4621-b4e3-b52701799d77/transcript?format=WebVTT&t=1797893844",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1878220033",
+  "name": "Love Trapped",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/20968bfe-1a62-450f-a762-b3de0110281c/1c0ae3b2-ec1e-4a0c-a144-b3de01102fb1/podcast.rss",
+  "genre": "True Crime",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Love Trapped",
+  "feed_language": "en-US",
+  "n_items": 37,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Announcing...Love Trapped: The Documentary",
+  "pub_date": "Thu, 12 Nov 2026 19:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8ea6598a-7879-4579-8073-b5000136bafd/transcript?format=WebVTT&t=1794510064",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8ea6598a-7879-4579-8073-b5000136bafd/transcript?format=WebVTT&t=1794510064",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8ea6598a-7879-4579-8073-b5000136bafd/transcript?format=WebVTT&t=1794510064",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1755468297",
+  "name": "Better Teaching: Only Stuff That Works",
+  "feed_url": "https://feeds.transistor.fm/better-teaching",
+  "genre": "How To",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Better Teaching: Only Stuff That Works",
+  "feed_language": "en",
+  "n_items": 130,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "How to Start Coaching Faster and More Effectively",
+  "pub_date": "Wed, 12 Aug 2026 00:00:00 -0700",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/33a8f877/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/33a8f877/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/33a8f877/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "strict_positive"
+ },
+ {
+  "collection_id": "1738650060",
+  "name": "Good Content with Shannon McKinstrie",
+  "feed_url": "https://rss.buzzsprout.com/2316884.rss",
+  "genre": "Marketing",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Good Content with Shannon McKinstrie",
+  "feed_language": "en-us",
+  "n_items": 146,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "What You Really Need to Know About Writing Instagram Captions",
+  "pub_date": "Tue, 11 Jun 2024 05:00:00 -0400",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2316884/15225585/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2316884/15225585/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "www.buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2316884/15225585/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1608074125",
+  "name": "EL PULSO DE LA REP\u00daBLICA",
+  "feed_url": "https://media.rss.com/elpulso/feed.xml",
+  "genre": "Comedy",
+  "feed_host": "media.rss.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "EL PULSO DE LA REP\u00daBLICA",
+  "feed_language": "es",
+  "n_items": 449,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "EL PULSO DEL ADIOS",
+  "pub_date": "Sun, 20 Dec 2026 18:36:31 GMT",
+  "candidates": [
+   {
+    "url": "https://transcripts.rss.com/105504/3392466/transcript",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://transcripts.rss.com/105504/3392466/transcript",
+    "host": "transcripts.rss.com",
+    "config": "rss.com",
+    "server_status": 200,
+    "final_url": "https://transcripts.rss.com/105504/3392466/transcript",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "6837420861",
+  "name": "Shades of Stupid",
+  "feed_url": "https://rss.buzzsprout.com/2663333.rss",
+  "genre": "Society & Culture",
+  "feed_host": "rss.buzzsprout.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Shades of Stupid",
+  "feed_language": "en-us",
+  "n_items": 6,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "50 shades of sleigh - hollerday special! | SOSpod - ep.5",
+  "pub_date": "Wed, 23 Dec 2026 05:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2663333/20316638/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2663333/20316638/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "www.buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2663333/20316638/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1565833096",
+  "name": "Mile High FI Podcast",
+  "feed_url": "https://feeds.castos.com/kd7m0",
+  "genre": "Careers",
+  "feed_host": "feeds.castos.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Mile High FI Podcast",
+  "feed_language": "en-us",
+  "n_items": 369,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Retiring Early While Your Partner Keeps Working | Listener Q&A | MHFI 353",
+  "pub_date": "Tue, 22 Dec 2026 13:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://media-assets.castos.com/transcripts/2719323/transcript.vtt",
+    "language": "en-us",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://media-assets.castos.com/transcripts/2719323/transcript.vtt",
+    "host": "media-assets.castos.com",
+    "config": "castos.com",
+    "server_status": 200,
+    "final_url": "https://media-assets.castos.com/transcripts/2719323/transcript.vtt",
+    "content_type": "text/vtt; charset=UTF-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1118073831",
+  "name": "Chad the Birdcast",
+  "feed_url": "https://www.omnycontent.com/d/playlist/a7b0bd27-d748-4fbe-ab3b-a6fa0049bcf6/9f5671f5-1894-4d8d-b9a8-b1710126c08f/31282ae7-687a-4f12-bdff-b1710126c0be/podcast.rss",
+  "genre": "Stand-Up",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Chad the Birdcast",
+  "feed_language": "en-US",
+  "n_items": 100,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "O'Hara of O'Hare",
+  "pub_date": "Tue, 10 Feb 2026 22:23:16 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/a7b0bd27-d748-4fbe-ab3b-a6fa0049bcf6/clips/17f8c0e4-9ced-4edd-bcfe-b3ed016f8c74/transcript?format=WebVTT&t=1770762178",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/a7b0bd27-d748-4fbe-ab3b-a6fa0049bcf6/clips/17f8c0e4-9ced-4edd-bcfe-b3ed016f8c74/transcript?format=WebVTT&t=1770762178",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/a7b0bd27-d748-4fbe-ab3b-a6fa0049bcf6/clips/17f8c0e4-9ced-4edd-bcfe-b3ed016f8c74/transcript?format=WebVTT&t=1770762178",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "268942353",
+  "name": "Enterprising Investor",
+  "feed_url": "https://feeds.transistor.fm/enterprising-investor",
+  "genre": "Non-Profit",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Enterprising Investor",
+  "feed_language": "en",
+  "n_items": 568,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Eddie Perkin, CFA: How to Outthink Investment Biases",
+  "pub_date": "Tue, 15 Sep 2026 03:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/ff12df03/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/ff12df03/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/ff12df03/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "strict_positive"
+ },
+ {
+  "collection_id": "1315898827",
+  "name": "Credlin",
+  "feed_url": "https://www.omnycontent.com/d/playlist/2fb3740d-3436-44af-8cc0-a91900716aa5/0dca146c-7ce1-4a32-9b05-ac2a00524989/65d91c4f-fd4c-4907-822a-ac2a00524989/podcast.rss",
+  "genre": "News",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Credlin",
+  "feed_language": "en-US",
+  "n_items": 2050,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Credlin | 24 December",
+  "pub_date": "Thu, 24 Dec 2026 08:18:46 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/51794dd0-adff-4df4-bd59-b52a00880e3c/transcript?format=WebVTT&t=1798100370",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/51794dd0-adff-4df4-bd59-b52a00880e3c/transcript?format=WebVTT&t=1798100370",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/51794dd0-adff-4df4-bd59-b52a00880e3c/transcript?format=WebVTT&t=1798100370",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1476656511",
+  "name": "The Missing Australia",
+  "feed_url": "https://www.omnycontent.com/d/playlist/2fb3740d-3436-44af-8cc0-a91900716aa5/8e1ecdbc-e054-4a9f-9ec2-b4f9005bd728/53404371-e907-4cb3-b1ef-b4f9005bdb2d/podcast.rss",
+  "genre": "True Crime",
+  "feed_host": "www.omnycontent.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "The Missing Australia",
+  "feed_language": "en-US",
+  "n_items": 53,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Most Listened to Episodes -Paul Stevenson  missing",
+  "pub_date": "Wed, 23 Dec 2026 14:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/2fb3740d-3436-44af-8cc0-a91900716aa5/clips/aec912c2-b52e-4c1d-85e6-b52100296e8a/transcript?format=WebVTT&t=1797301958",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1629889515",
+  "name": "Emotionally Online",
+  "feed_url": "https://feeds.redcircle.com/f0827e48-15bf-45e1-913f-95996ace10e6",
+  "genre": "Personal Journals",
+  "feed_host": "feeds.redcircle.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Emotionally Online",
+  "feed_language": "en",
+  "n_items": 235,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "the tom sandoval x egg whites collab that cures you | pumpcast szn 4 ep. 5",
+  "pub_date": "Tue, 22 Dec 2026 16:00:12 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/22/1/d476115f-e97b-46d0-b436-7a00a7fd97bc_3499801878.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/22/1/d476115f-e97b-46d0-b436-7a00a7fd97bc_3499801878.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/22/1/d476115f-e97b-46d0-b436-7a00a7fd97bc_3499801878.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ },
+ {
+  "collection_id": "1235917132",
+  "name": "Grant Writing & Funding",
+  "feed_url": "https://feeds.transistor.fm/grant-writing-funding",
+  "genre": "Non-Profit",
+  "feed_host": "feeds.transistor.fm",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Grant Writing & Funding",
+  "feed_language": "en",
+  "n_items": 588,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "Trends Every Freelance Grant Writer Needs to Know in 2027",
+  "pub_date": "Tue, 15 Dec 2026 07:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/f8805b69/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/f8805b69/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/f8805b69/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "strict_positive"
+ },
+ {
+  "collection_id": "1653958627",
+  "name": "Bratwurst und Baklava - mit \u00d6zcan Cosar und Bastian Bielendorfer",
+  "feed_url": "https://cdn.audiorella.com/podcasts/1742-bratwurst-und-baklava-mit-ozcan-cosar-und-bastian-bielendorfer/feed.rss",
+  "genre": "Stand-Up",
+  "feed_host": "cdn.audiorella.com",
+  "feed_status": 200,
+  "feed_error": null,
+  "truncated": false,
+  "class": "declared_vtt",
+  "feed_title": "Bratwurst und Baklava - mit \u00d6zcan Cosar und Bastian Bielendorfer",
+  "feed_language": "de",
+  "n_items": 375,
+  "any_transcript": true,
+  "any_vtt": true,
+  "episode_title": "#372 Million Dollar Schl\u00fcsseldienst",
+  "pub_date": "Wed, 23 Dec 2026 00:01:00 +0100",
+  "candidates": [
+   {
+    "url": "https://cdn.audiorella.com/podcasts/1742-bratwurst-und-baklava-mit-ozcan-cosar-und-bastian-bielendorfer/261192-372-million-dollar-schluesseldienst.vtt?v=2",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "other_transcript_types": [
+   "text/html",
+   "text/plain"
+  ],
+  "checks": [
+   {
+    "url": "https://cdn.audiorella.com/podcasts/1742-bratwurst-und-baklava-mit-ozcan-cosar-und-bastian-bielendorfer/261192-372-million-dollar-schluesseldienst.vtt?v=2",
+    "host": "cdn.audiorella.com",
+    "config": "audiorella.com",
+    "server_status": 200,
+    "final_url": "https://cdn.audiorella.com/podcasts/1742-bratwurst-und-baklava-mit-ozcan-cosar-und-bastian-bielendorfer/261192-372-million-dollar-schluesseldienst.vtt?v=2",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "episode_class_header": "resolved"
+ }
+]

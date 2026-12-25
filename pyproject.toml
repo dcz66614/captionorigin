@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "caption-origin"
+version = "0.1.0"
+description = "Audit whether declared podcast WebVTT captions are readable cross-origin by anonymous web players"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+[project.scripts]
+caption-origin = "caption_origin.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

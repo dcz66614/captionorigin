@@ -1,0 +1,425 @@
+{
+ "project": "P094 CaptionOrigin",
+ "date": "2026-12-25",
+ "frame": {
+  "feeds": 7675,
+  "source": "Apple Podcasts top-podcast charts (20 country overall + US genre), iTunes lookup feedUrl",
+  "charts_attempted": 52,
+  "unique_chart_ids": 7834
+ },
+ "pilot": {
+  "sample": 300,
+  "scan_counts": {
+   "no_vtt_declared": 256,
+   "feed_unreadable": 6,
+   "declared_vtt": 32,
+   "feed_parse_error": 6
+  },
+  "eligible": 31,
+  "strict_header": 4,
+  "strict_configs": {
+   "talkpython.fm": 1,
+   "transistor.fm": 3
+  }
+ },
+ "sample_scan_counts": {
+  "no_vtt_declared": 2128,
+  "feed_parse_error": 11,
+  "declared_vtt": 303,
+  "feed_unreadable": 58
+ },
+ "sample_scanned": 2500,
+ "declaration_rate_pct": 12.12,
+ "declaration_manski_pct": [
+  12.12,
+  14.88
+ ],
+ "sample": {
+  "n": 2500,
+  "seed": 9403,
+  "frame_feeds": 7675
+ },
+ "checked_declared": 303,
+ "eligible": 303,
+ "strict": 21,
+ "resolved": 282,
+ "not_eligible": 0,
+ "headline_pct": 6.93,
+ "headline_wilson95_pct": [
+  4.58,
+  10.36
+ ],
+ "browser": {
+  "chromium_version": "161.0.8219.4",
+  "strict_confirmed": 21,
+  "strict_total": 21,
+  "resolved_sample": 40,
+  "resolved_confirmed": 40
+ },
+ "configs": [
+  {
+   "config": "omny.fm",
+   "eligible": 85,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "buzzsprout.com",
+   "eligible": 67,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "spreaker.com",
+   "eligible": 51,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "podigee-cdn.net",
+   "eligible": 18,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "transistor.fm",
+   "eligible": 17,
+   "strict": 17,
+   "rate_pct": 100.0
+  },
+  {
+   "config": "pod-public-transcripts.s3.us-east-2.amazonaws.com",
+   "eligible": 15,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "flightcast.com",
+   "eligible": 12,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "substack.com",
+   "eligible": 10,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "rss.com",
+   "eligible": 5,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "podbean.com",
+   "eligible": 4,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "libsyn.com",
+   "eligible": 4,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "audiorella.com",
+   "eligible": 3,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "blubrry.com",
+   "eligible": 3,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "beehiiv.com",
+   "eligible": 2,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "riverside.com",
+   "eligible": 1,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "ausha.co",
+   "eligible": 1,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "castos.com",
+   "eligible": 1,
+   "strict": 0,
+   "rate_pct": 0.0
+  },
+  {
+   "config": "freakshow.fm",
+   "eligible": 1,
+   "strict": 1,
+   "rate_pct": 100.0
+  },
+  {
+   "config": "pythonbytes.fm",
+   "eligible": 1,
+   "strict": 1,
+   "rate_pct": 100.0
+  },
+  {
+   "config": "cachefly.net",
+   "eligible": 1,
+   "strict": 1,
+   "rate_pct": 100.0
+  },
+  {
+   "config": "talkpython.fm",
+   "eligible": 1,
+   "strict": 1,
+   "rate_pct": 100.0
+  }
+ ],
+ "strict_configs": {
+  "freakshow.fm": 1,
+  "transistor.fm": 17,
+  "pythonbytes.fm": 1,
+  "cachefly.net": 1,
+  "talkpython.fm": 1
+ },
+ "leave_largest_strict_config_out": {
+  "config": "transistor.fm",
+  "strict": 4,
+  "eligible": 286,
+  "rate_pct": 1.4
+ },
+ "config_equal_mean_pct_ge5": 11.11,
+ "config_equal_n_ge5": 9,
+ "recent_90d": {
+  "eligible": 240,
+  "strict": 12,
+  "rate_pct": 5.0
+ },
+ "strict_with_alternative_format": 15,
+ "strict_examples": [
+  {
+   "name": "Freak Show",
+   "episode": "FS316 Dauerfeuer",
+   "pub_date": "Wed, 23 Dec 2026 04:49:01 +0000",
+   "feed_url": "https://feeds.metaebene.me/freakshow/mp3",
+   "config": "freakshow.fm",
+   "candidate_urls": [
+    "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt"
+   ]
+  },
+  {
+   "name": "Acquired",
+   "episode": "LEGO",
+   "pub_date": "Sun, 06 Dec 2026 19:09:48 -0800",
+   "feed_url": "https://feeds.transistor.fm/acquired",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/4ee1874c/transcript.vtt"
+   ]
+  },
+  {
+   "name": "Behavior Gap Radio",
+   "episode": "1031 | Your Old Car",
+   "pub_date": "Fri, 29 Mar 2024 02:00:00 -0600",
+   "feed_url": "https://feeds.transistor.fm/behavior-gap-radio-exploring-human-behavior-with-a-sharpie",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/d1cdf53c/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Big Digital Energy",
+   "episode": "Silicon Valley & Fracking, Wind is Dead? Bank's Carbon Footprint? | BDE 08.01.23",
+   "pub_date": "Mon, 31 Jul 2023 22:05:02 -0700",
+   "feed_url": "https://feeds.transistor.fm/big-digital-energy",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/3c080790/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Carioca Connection - Brazilian Portuguese Conversation",
+   "episode": "Passeando com o Buddy {Having a Dog in the City}",
+   "pub_date": "Thu, 24 Dec 2026 16:00:00 +0000",
+   "feed_url": "https://feeds.transistor.fm/carioca-connection-brazilian-portuguese-conversation-79ed6130-3df4-4e42-a017-6aadd7a6ff12",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/24262c39/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Closing Market Report",
+   "episode": "Fall 2026 Fertilizer Management Considerations",
+   "pub_date": "Thu, 15 Oct 2026 07:00:00 -0500",
+   "feed_url": "https://feeds.transistor.fm/closing-market-report",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/08bd24c5/transcription.vtt"
+   ]
+  },
+  {
+   "name": "How to Retire on Time",
+   "episode": "When You Love Working but Medicare Surcharges Keep Showing Up",
+   "pub_date": "Thu, 24 Dec 2026 15:00:00 -0600",
+   "feed_url": "https://feeds.transistor.fm/how-to-retire-on-time",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/f347354e/transcription.vtt"
+   ]
+  },
+  {
+   "name": "L.A. Marzulli Insights",
+   "episode": "Our Blessed Hope: The Rapture of the Church!",
+   "pub_date": "Tue, 03 Nov 2026 21:53:42 -0800",
+   "feed_url": "https://feeds.transistor.fm/la-marzulli-insights",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/50fc43b9/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Practical AI",
+   "episode": "An AI Agent Walks Into a Bank\u2026",
+   "pub_date": "Thu, 17 Dec 2026 05:00:00 -0500",
+   "feed_url": "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/687949d4/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Primary Technology",
+   "episode": "iPhone 18 Pro Reviews, iOS 27 + Siri AI are OUT, AI Annihilation or Nah?",
+   "pub_date": "Thu, 17 Sep 2026 13:31:24 -0400",
+   "feed_url": "https://feeds.transistor.fm/primary-technology",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/57f8ff1a/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Retirement Answer Man",
+   "episode": "Rocking a Solo Retirement: Meet Nick/Meet Laura",
+   "pub_date": "Wed, 08 Jan 2025 05:08:00 -0600",
+   "feed_url": "https://feeds.transistor.fm/retirement-answer-man",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/e2ea5b48/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Retirement Answers",
+   "episode": "Working One More Year is Costing You More Than You Realize",
+   "pub_date": "Tue, 08 Sep 2026 07:47:42 -0500",
+   "feed_url": "https://feeds.transistor.fm/retirement-answers",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/142843a4/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Rust in je hoofd",
+   "episode": "Focus vasthouden in een wereld vol afleiding \u2013 met Mark Tigchelaar",
+   "pub_date": "Tue, 15 Jul 2025 07:00:00 +0200",
+   "feed_url": "https://feeds.transistor.fm/rust-in-je-hoofd",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/549a3e53/transcription.vtt"
+   ]
+  },
+  {
+   "name": "The Bird Bath",
+   "episode": "Patterson for $4.1B, TVC Merck\u2019d, VCA/Antech One Health",
+   "pub_date": "Tue, 17 Dec 2024 09:00:00 -0500",
+   "feed_url": "https://feeds.transistor.fm/the-bird-bath",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/f21cb23f/transcription.vtt"
+   ]
+  },
+  {
+   "name": "The Circuit",
+   "episode": "Episode 70!!! NPUs!!!!!!!!",
+   "pub_date": "Sun, 02 Jun 2024 10:55:10 -0700",
+   "feed_url": "https://feeds.transistor.fm/the-circuit",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/e82cb416/transcription.vtt"
+   ]
+  },
+  {
+   "name": "Think Fast Talk Smart: Communication Techniques",
+   "episode": "352. Rethinks: A Record-Setting Coach\u2019s Guide to Communication",
+   "pub_date": "Thu, 24 Dec 2026 06:00:00 -0800",
+   "feed_url": "https://feeds.transistor.fm/think-fast-talk-smart-communication-techniques",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/bb60f579/transcript.vtt"
+   ]
+  },
+  {
+   "name": "This Week in Privacy",
+   "episode": "They Hacked Their Own Customers to Fix a Breach?",
+   "pub_date": "Sat, 12 Dec 2026 13:02:36 -0600",
+   "feed_url": "https://feeds.transistor.fm/this-week-in-privacy",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/cd797571/transcript.vtt"
+   ]
+  },
+  {
+   "name": "You'll Hear It: Full Album Deep Dives with Jazz Musicians",
+   "episode": "The Coziest Tracks We Know",
+   "pub_date": "Mon, 19 Oct 2026 03:00:00 -0500",
+   "feed_url": "https://feeds.transistor.fm/youll-hear-it-music-advice",
+   "config": "transistor.fm",
+   "candidate_urls": [
+    "https://share.transistor.fm/s/2a23d785/transcript.vtt"
+   ]
+  },
+  {
+   "name": "Python Bytes",
+   "episode": "#510 Glazing dux",
+   "pub_date": "Tue, 22 Dec 2026 22:10:11 +0000",
+   "feed_url": "https://pythonbytes.fm/episodes/rss",
+   "config": "pythonbytes.fm",
+   "candidate_urls": [
+    "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt"
+   ]
+  },
+  {
+   "name": "So There I Was",
+   "episode": "New Life for YL-37 Episode 208",
+   "pub_date": "Thu, 23 Apr 2026 08:05:00 +0000",
+   "feed_url": "https://sothereiwas.us/?feed=podcast",
+   "config": "cachefly.net",
+   "candidate_urls": [
+    "https://backbeat.cachefly.net/sothereiwas/episode208.vtt"
+   ]
+  },
+  {
+   "name": "Talk Python To Me",
+   "episode": "#574: AI Agents + Python vs. Black Hole Jets",
+   "pub_date": "Tue, 22 Dec 2026 22:15:45 +0000",
+   "feed_url": "https://talkpython.fm/episodes/rss",
+   "config": "talkpython.fm",
+   "candidate_urls": [
+    "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt"
+   ]
+  }
+ ],
+ "composition_check": {
+  "eligible_plus_not": 303,
+  "checked": 303,
+  "scan_sum": 2500
+ }
+}

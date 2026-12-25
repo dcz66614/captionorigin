@@ -1,0 +1,1215 @@
+[
+ {
+  "audit_class": "strict",
+  "name": "Think Fast Talk Smart: Communication Techniques",
+  "feed_url": "https://feeds.transistor.fm/think-fast-talk-smart-communication-techniques",
+  "episode": "352. Rethinks: A Record-Setting Coach\u2019s Guide to Communication",
+  "pub_date": "Thu, 24 Dec 2026 06:00:00 -0800",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/bb60f579/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Closing Market Report",
+  "feed_url": "https://feeds.transistor.fm/closing-market-report",
+  "episode": "Fall 2026 Fertilizer Management Considerations",
+  "pub_date": "Thu, 15 Oct 2026 07:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/08bd24c5/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Carioca Connection - Brazilian Portuguese Conversation",
+  "feed_url": "https://feeds.transistor.fm/carioca-connection-brazilian-portuguese-conversation-79ed6130-3df4-4e42-a017-6aadd7a6ff12",
+  "episode": "Passeando com o Buddy {Having a Dog in the City}",
+  "pub_date": "Thu, 24 Dec 2026 16:00:00 +0000",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/24262c39/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "pt-br"
+ },
+ {
+  "audit_class": "strict",
+  "name": "The Circuit",
+  "feed_url": "https://feeds.transistor.fm/the-circuit",
+  "episode": "Episode 70!!! NPUs!!!!!!!!",
+  "pub_date": "Sun, 02 Jun 2024 10:55:10 -0700",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/e82cb416/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Freak Show",
+  "feed_url": "https://feeds.metaebene.me/freakshow/mp3",
+  "episode": "FS316 Dauerfeuer",
+  "pub_date": "Wed, 23 Dec 2026 04:49:01 +0000",
+  "candidates": [
+   {
+    "url": "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "http://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+    "host": "freakshow.fm",
+    "config": "freakshow.fm",
+    "server_status": 200,
+    "final_url": "https://freakshow.fm/fs316-dauerfeuer?podlove_transcript=webvtt",
+    "content_type": "text/vtt;charset=UTF-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "feed_language": "de-DE"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Practical AI",
+  "feed_url": "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
+  "episode": "An AI Agent Walks Into a Bank\u2026",
+  "pub_date": "Thu, 17 Dec 2026 05:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/687949d4/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en-us"
+ },
+ {
+  "audit_class": "strict",
+  "name": "This Week in Privacy",
+  "feed_url": "https://feeds.transistor.fm/this-week-in-privacy",
+  "episode": "They Hacked Their Own Customers to Fix a Breach?",
+  "pub_date": "Sat, 12 Dec 2026 13:02:36 -0600",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/cd797571/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Python Bytes",
+  "feed_url": "https://pythonbytes.fm/episodes/rss",
+  "episode": "#510 Glazing dux",
+  "pub_date": "Tue, 22 Dec 2026 22:10:11 +0000",
+  "candidates": [
+   {
+    "url": "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://pythonbytes.fm/episodes/vtt_transcript/510/glazing-dux.vtt",
+    "host": "pythonbytes.fm",
+    "config": "pythonbytes.fm",
+    "server_status": 200,
+    "final_url": "https://pythonbytes.fm/episodes/show/510/glazing-dux.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en-us"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Acquired",
+  "feed_url": "https://feeds.transistor.fm/acquired",
+  "episode": "LEGO",
+  "pub_date": "Sun, 06 Dec 2026 19:09:48 -0800",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/4ee1874c/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Retirement Answers",
+  "feed_url": "https://feeds.transistor.fm/retirement-answers",
+  "episode": "Working One More Year is Costing You More Than You Realize",
+  "pub_date": "Tue, 08 Sep 2026 07:47:42 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/142843a4/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "How to Retire on Time",
+  "feed_url": "https://feeds.transistor.fm/how-to-retire-on-time",
+  "episode": "When You Love Working but Medicare Surcharges Keep Showing Up",
+  "pub_date": "Thu, 24 Dec 2026 15:00:00 -0600",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/f347354e/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Primary Technology",
+  "feed_url": "https://feeds.transistor.fm/primary-technology",
+  "episode": "iPhone 18 Pro Reviews, iOS 27 + Siri AI are OUT, AI Annihilation or Nah?",
+  "pub_date": "Thu, 17 Sep 2026 13:31:24 -0400",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/57f8ff1a/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "Big Digital Energy",
+  "feed_url": "https://feeds.transistor.fm/big-digital-energy",
+  "episode": "Silicon Valley & Fracking, Wind is Dead? Bank's Carbon Footprint? | BDE 08.01.23",
+  "pub_date": "Mon, 31 Jul 2023 22:05:02 -0700",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/3c080790/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "The Bird Bath",
+  "feed_url": "https://feeds.transistor.fm/the-bird-bath",
+  "episode": "Patterson for $4.1B, TVC Merck\u2019d, VCA/Antech One Health",
+  "pub_date": "Tue, 17 Dec 2024 09:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/f21cb23f/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "strict",
+  "name": "L.A. Marzulli Insights",
+  "feed_url": "https://feeds.transistor.fm/la-marzulli-insights",
+  "episode": "Our Blessed Hope: The Rapture of the Church!",
+  "pub_date": "Tue, 03 Nov 2026 21:53:42 -0800",
+  "candidates": [
+   {
+    "url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+    "language": "",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+    "host": "share.transistor.fm",
+    "config": "transistor.fm",
+    "server_status": 200,
+    "final_url": "https://share.transistor.fm/s/50fc43b9/transcription.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": null,
+     "https://example.org": null
+    },
+    "browser": null,
+    "class": "cors_blocked_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "La Mano Peluda",
+  "feed_url": "https://media.rss.com/la-mano-peluda/feed.xml",
+  "episode": "La Mano Peluda I Martes 22 de Diciembre de 2026",
+  "pub_date": "Wed, 23 Dec 2026 03:55:23 GMT",
+  "candidates": [
+   {
+    "url": "https://transcripts.rss.com/93209/3459959/transcript",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://transcripts.rss.com/93209/3459959/transcript",
+    "host": "transcripts.rss.com",
+    "config": "rss.com",
+    "server_status": 200,
+    "final_url": "https://transcripts.rss.com/93209/3459959/transcript",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "es"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "The Every Podcast",
+  "feed_url": "https://rss2.flightcast.com/vh1lt5f2oeh4a5hn5jglgpzg.xml",
+  "episode": "How Sahil Lavingia Built an IRS App With Claude",
+  "pub_date": "Wed, 23 Dec 2026 14:00:00 -0000",
+  "candidates": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+    "language": "en",
+    "rel": "captions"
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+    "host": "rss.flightcast.com",
+    "config": "flightcast.com",
+    "server_status": 200,
+    "final_url": "https://rss.flightcast.com/transcripts/01MA51MA3AWSEDE2M8QFGPVQAF.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Ron Ananian The Car Doctor",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/23b3ebcc-d509-4d04-8003-ae32006cd9bb/6079d671-6a0e-4c7c-bb47-ae32006cd9c9/podcast.rss",
+  "episode": "Another VW, Another Repair, Another Sawzall Needed - Hour 1",
+  "pub_date": "Sat, 19 Dec 2026 23:08:56 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6be910a0-fa7c-4605-b295-b5250168e82b/transcript?format=WebVTT&amp;t=1797717425",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6be910a0-fa7c-4605-b295-b5250168e82b/transcript?format=WebVTT&amp;t=1797717425",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6be910a0-fa7c-4605-b295-b5250168e82b/transcript?format=WebVTT&amp;t=1797717425",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "feed_language": "en-US"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "The Shit No One Tells You About Writing",
+  "feed_url": "https://feeds.redcircle.com/92e239f2-2203-408a-956f-bca63701eced",
+  "episode": "Insights from Jessica Brody on How to Write a Murder",
+  "pub_date": "Thu, 24 Dec 2026 06:00:21 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "pod-public-transcripts.s3.us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/9/16/888e97cf-5f13-46c8-8a58-f857ab603aff_2215743206.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en-US"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Watchdog on Wall Street with Chris Markowski",
+  "feed_url": "https://www.spreaker.com/show/3513064/episodes/feed",
+  "episode": "The Greatest Story Ever Told Isn\u2019t Over Yet",
+  "pub_date": "Thu, 24 Dec 2026 21:00:02 +0000",
+  "candidates": [
+   {
+    "url": "https://transcription.spreaker.com/starship/e966fad1-1699-4b67-8fc9-6f5167408ba5/e966fad1-1699-4b67-8fc9-6f5167408ba5.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://transcription.spreaker.com/starship/e966fad1-1699-4b67-8fc9-6f5167408ba5/e966fad1-1699-4b67-8fc9-6f5167408ba5.vtt",
+    "host": "transcription.spreaker.com",
+    "config": "spreaker.com",
+    "server_status": 200,
+    "final_url": "https://transcription.spreaker.com/starship/e966fad1-1699-4b67-8fc9-6f5167408ba5/e966fad1-1699-4b67-8fc9-6f5167408ba5.vtt",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/x-subrip",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Science of Reading: The Podcast",
+  "feed_url": "https://rss.buzzsprout.com/612361.rss",
+  "episode": "A better way to teach our teachers, with Dr. Karen Betz",
+  "pub_date": "Wed, 23 Apr 2025 02:00:00 -0400",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/612361/16991753/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/612361/16991753/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/612361/16991753/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "feed_language": "en-us"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "The Modeling Insanity Podcast",
+  "feed_url": "https://rss.buzzsprout.com/2199416.rss",
+  "episode": "Episode 55: The Insanity Year End Christmas Spectacular",
+  "pub_date": "Fri, 18 Dec 2026 15:00:00 -0500",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2199416/20296377/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "feed_language": "en-us"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "The Sean Hannity Show",
+  "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4a0aa31f-d7ec-4ee3-915f-ae300188d2da/554b2774-1072-4afc-88b3-ae300188d2e8/podcast.rss",
+  "episode": "Best of Hannity: Peter Navarro on America's Manufacturing Comeback and the Fauci Controversy",
+  "pub_date": "Thu, 24 Dec 2026 23:10:00 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4ce5bac8-e5be-46ec-9bb9-b529018b1882/transcript?format=WebVTT&amp;t=1798070417",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4ce5bac8-e5be-46ec-9bb9-b529018b1882/transcript?format=WebVTT&amp;t=1798070417",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4ce5bac8-e5be-46ec-9bb9-b529018b1882/transcript?format=WebVTT&amp;t=1798070417",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "feed_language": "en-US"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Core Memory",
+  "feed_url": "https://api.substack.com/feed/podcast/320996.rss",
+  "episode": "Would You Upload Your Brain To Live Forever? - EP 102 Michael Andregg",
+  "pub_date": "Wed, 23 Dec 2026 14:09:24 GMT",
+  "candidates": [
+   {
+    "url": "https://api.substack.com/feed/podcast/transcript/230549779/015510853ad3efab8036d54bc212ed05.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://api.substack.com/feed/podcast/transcript/230549779/015510853ad3efab8036d54bc212ed05.vtt",
+    "host": "api.substack.com",
+    "config": "substack.com",
+    "server_status": 200,
+    "final_url": "https://substackcdn.com/video_upload/post/230549779/c5de9e52-e8aa-451b-a976-44c0f107ed4e/1797994927/en.vtt?Expires=1798248566&Key-Pair-Id=APKAIVDA3NPSMPSPESQQ&Signature=IZ2nRf~K14HQDGc4~Z5Bq0O~fX-bAWSIHv7F4F~f0zLMmeYz7BlBTGhRY~-a5hiFNbZ24eek6XTm3xi~tv2dshqDM~5LgQXraK88SHNT-e~m6H6ZMNT6JQx5jpBza9yXVw7KPxxHGTyOo-ArwE2ldT2kCYd6tAnJ~byMB-rNF7hDslvythqKbe~r54zhaZhofYuc3~KBDsO~DSNLkSFZ-ymDQipPuXKUC-S3GmYs51sGNkbCmpo14jqDwtAdcpfNvy6IVfgyBe-iE4zgRR9Y0hhLM-XSZvdSKmonmE6DL8W5Jf8lFVRoQZzc-ksQxRMBGQrUa72ee9DwiWQNRKFLqQ__",
+    "content_type": "binary/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "The BYC Podcast",
+  "feed_url": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/f471b2a1-18b5-478a-bb27-adef016c50fe/117551c5-f081-4f2b-be60-adef016c5128/podcast.rss",
+  "episode": "\"Where Have All The Hundreds Gone?\"",
+  "pub_date": "Wed, 04 Dec 2024 03:34:19 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/7c4e6f59-fef4-42d0-bfa4-b23c003507b2/transcript?format=WebVTT&t=1733282907",
+    "language": "en-us",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/7c4e6f59-fef4-42d0-bfa4-b23c003507b2/transcript?format=WebVTT&t=1733282907",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/7784f840-c291-422a-924b-ad9000bbad71/clips/7c4e6f59-fef4-42d0-bfa4-b23c003507b2/transcript?format=WebVTT&t=1733282907",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "feed_language": "en-US"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Falen, Colt & Jenny",
+  "feed_url": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/2232c7bb-5ddd-4855-8241-b36701025e80/4ca42ca7-c49a-44a8-bae3-b36701025e89/podcast.rss",
+  "episode": "6AM Hour - Colt's Gift That'll Keep Giving",
+  "pub_date": "Wed, 23 Dec 2026 16:01:12 +0000",
+  "candidates": [
+   {
+    "url": "https://api.omny.fm/orgs/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/clips/e5415e4d-44b1-4d44-8944-b52901076f7d/transcript?format=WebVTT&t=1798041874",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://api.omny.fm/orgs/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/clips/e5415e4d-44b1-4d44-8944-b52901076f7d/transcript?format=WebVTT&t=1798041874",
+    "host": "api.omny.fm",
+    "config": "omny.fm",
+    "server_status": 200,
+    "final_url": "https://api.omny.fm/orgs/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/clips/e5415e4d-44b1-4d44-8944-b52901076f7d/transcript?format=WebVTT&t=1798041874",
+    "content_type": "text/vtt",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/srt",
+   "text/plain"
+  ],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Lenny's Podcast: Product | Career | Growth",
+  "feed_url": "https://api.substack.com/feed/podcast/10845.rss",
+  "episode": "Why AI is creating a boom of new artists | Inside the next creator economy",
+  "pub_date": "Tue, 22 Dec 2026 13:31:57 GMT",
+  "candidates": [
+   {
+    "url": "https://api.substack.com/feed/podcast/transcript/228761111/258c8a9c93ef65095de39e96e1557804.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://api.substack.com/feed/podcast/transcript/228761111/258c8a9c93ef65095de39e96e1557804.vtt",
+    "host": "api.substack.com",
+    "config": "substack.com",
+    "server_status": 200,
+    "final_url": "https://substackcdn.com/video_upload/post/228761111/42a3fa34-5b7a-4b14-b120-9758515690e9/1797825348/en.vtt?Expires=1798248532&Key-Pair-Id=APKAIVDA3NPSMPSPESQQ&Signature=MTGofp3vUJqt04BjqTPh-5Ai3F0uCtxB~8ZWN2t6Ykutt87~vDyjAzND6~KIRK-WWcS4n7a7sQBEPs-tlQZv53DOvMBf4GO~-TZa~qsQTAgsrAedrGkAMXuuy~TP6Y7AKKj5FxiMgGm~QtRKSx0JFMVfXybnwLh7NhC8af1k-o~4EYVL5DWwesWD2EUPQCPkq62-8BqdjEboRJJm~w7swx1vH2tEF2gM2PXK5YF-MbY5IRC2FoZ82yGwfapenzdb3DDOai6LI~wT~C95Etd05JfuDmfAsL0zDfnHHOcfmB4h0L1n8cfltiQxbkbgWmlqzKe1l81nWXxpeIf21YEFng__",
+    "content_type": "binary/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Stammplatz \u2013 Fu\u00dfball News t\u00e4glich",
+  "feed_url": "https://stammplatz.podigee.io/feed/mp3",
+  "episode": "Winter-Spezial #3: Weihnachtswunder",
+  "pub_date": "Wed, 23 Dec 2026 23:01:00 +0000",
+  "candidates": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u3502/aa755ee6-199f-4fef-bd21-92f42eb8dc46.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://main.podigee-cdn.net/uploads/u3502/aa755ee6-199f-4fef-bd21-92f42eb8dc46.vtt",
+    "host": "main.podigee-cdn.net",
+    "config": "podigee-cdn.net",
+    "server_status": 200,
+    "final_url": "https://main.podigee-cdn.net/uploads/u3502/aa755ee6-199f-4fef-bd21-92f42eb8dc46.vtt",
+    "content_type": "application/octet-stream",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json"
+  ],
+  "feed_language": "de"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "Feeding The Mouth That Bites You: Parenting Teens Into Adulthood",
+  "feed_url": "https://feeds.redcircle.com/ee1946d1-f358-4c27-a8c9-3d24cb517ac7",
+  "episode": "Episode 282: Did Planned Emancipation Work? Let\u2019s Ask Dr. Ken\u2019s Son (Part 1)",
+  "pub_date": "Tue, 22 Dec 2026 11:00:27 +0000",
+  "candidates": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/18/17/7db11a24-f5ae-4199-8ec1-8ab94a07807d_2121245538.vtt",
+    "language": "en",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/18/17/7db11a24-f5ae-4199-8ec1-8ab94a07807d_2121245538.vtt",
+    "host": "s3.us-east-2.amazonaws.com",
+    "config": "pod-public-transcripts.s3.us-east-2.amazonaws.com",
+    "server_status": 200,
+    "final_url": "https://s3.us-east-2.amazonaws.com/pod-public-transcripts/2026/12/18/17/7db11a24-f5ae-4199-8ec1-8ab94a07807d_2121245538.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [],
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "resolved",
+  "name": "The UGC Industry Podcast",
+  "feed_url": "https://rss.buzzsprout.com/2644189.rss",
+  "episode": "Fired 5 Days Before His Wedding. 6 Months Later, $30K Months With UGC | Noah Montgomery, Episode 16",
+  "pub_date": "Wed, 23 Dec 2026 14:00:00 -0600",
+  "candidates": [
+   {
+    "url": "https://www.buzzsprout.com/2644189/20318084/transcript.vtt",
+    "language": "",
+    "rel": ""
+   }
+  ],
+  "checks": [
+   {
+    "url": "https://www.buzzsprout.com/2644189/20318084/transcript.vtt",
+    "host": "www.buzzsprout.com",
+    "config": "buzzsprout.com",
+    "server_status": 200,
+    "final_url": "https://www.buzzsprout.com/2644189/20318084/transcript.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "valid_vtt": true,
+    "acao": {
+     "https://example.com": "*",
+     "https://example.org": "*"
+    },
+    "browser": null,
+    "class": "cors_readable_header",
+    "error": null
+   }
+  ],
+  "other_transcript_types": [
+   "application/json",
+   "application/x-subrip",
+   "text/html"
+  ],
+  "feed_language": "en-us"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Get Some with Gary Owen",
+  "feed_url": "https://rss.art19.com/get-some-with-gary-owen",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Luetin09 - Warhammer 40K Lore",
+  "feed_url": "https://feeds.megaphone.fm/luetin09",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Girls Gone Bible",
+  "feed_url": "https://rss.libsyn.com/shows/556267/destinations/4804772.xml",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "VREF | The Truth About the Aviation Market",
+  "feed_url": "https://api.riverside.com/hosting/KlKGheoM.rss",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Chasin' The Racin'",
+  "feed_url": "https://rss.libsyn.com/shows/156062/destinations/1016660.xml",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "El Rinc\u00f3n De Los Errores",
+  "feed_url": "https://feeds.acast.com/public/shows/6864161ed9fe1412183f8200",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "es"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Comfort Eating with Siobh\u00e1n McSweeney",
+  "feed_url": "https://feeds.acast.com/public/shows/c724f78c-8484-5e91-ab3f-7b530b4240dc",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Aftonbladet Krim",
+  "feed_url": "https://podcast.stream.schibsted.media/ab/1285?podcast",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "sv"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "Astrology of the Week Ahead with Chani Nicholas",
+  "feed_url": "https://anchor.fm/s/8c3f52c8/podcast/rss",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ },
+ {
+  "audit_class": "no_vtt",
+  "name": "VERY DELTA with Delta Work",
+  "feed_url": "https://rss.art19.com/verydelta",
+  "episode": null,
+  "pub_date": null,
+  "candidates": null,
+  "checks": null,
+  "other_transcript_types": null,
+  "feed_language": "en"
+ }
+]
